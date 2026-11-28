@@ -1,0 +1,110 @@
+{
+  "archive_gc_harms": 0,
+  "archive_gc_repairs": 2,
+  "binary_views": 78,
+  "deval_labels_source_sha256": "b89251b6d303c6e138bb96746df786d632943b969271b3a99fa657aedeb2881c",
+  "deval_unique_views": 80,
+  "four_state_support": {
+    "absent_assessable": 55,
+    "present": 23,
+    "unobservable_or_uncertain": 2
+  },
+  "h12_correct": 40,
+  "h12_wrong": 38,
+  "images_or_masks_opened": false,
+  "mechanism_pairwise_summary": {
+    "comparable_pairs": 108,
+    "margin": 0.5925925925925926,
+    "nearest_distance": 0.5
+  },
+  "official_types_read": false,
+  "old_vs_new_changes": {
+    "new_harms_not_in_old": {
+      "groups": 0,
+      "products": 0,
+      "views": 0
+    },
+    "new_repairs_not_in_old": {
+      "groups": 0,
+      "products": 0,
+      "views": 0
+    },
+    "old_harms_avoided_by_new": {
+      "groups": 0,
+      "products": 0,
+      "views": 0
+    },
+    "old_repairs_lost_by_new": {
+      "groups": 2,
+      "products": 1,
+      "views": 2
+    }
+  },
+  "output_sha256": {
+    "evaluation_summary.csv": "5033afde6a0be22dc24184507bab623a7cc3faf99fedf09f063177e2e5776f60",
+    "mechanism_pairing.csv": "8105d340c1a3fb16a35d36e81e9271eca39108c088aed87970989854097cc29d",
+    "old_new_change_decomposition.csv": "3ddeb7aba1efc15f1b38f90153405083b91764d20dae857e648cad5a9d03cc9b",
+    "old_new_changed_cases.csv": "ed09123f13ba8af7d5b6f4afa5fe79bb24e5a64f5b0763d96a749779d5abe152",
+    "product_summary.csv": "ce4d5322a4ddbd1202f0f29a3915b5d7f0edf133444e3178595ad69af6281b38",
+    "representative_stress_summary.csv": "daf72cd88cf04227a738b958d52ee50552a2fdba1c95d030ebf11c5b85e01869"
+  },
+  "prediction_sealed_before_deval_label_access": true,
+  "product_macro_ba_defined_products": 3,
+  "schema": "lp.d6.p3.g1c.margin-replay.evaluation.v1",
+  "stage_b_prediction_sha256": "88729e7e15068fe66101898ddfdef735c55e5a55bbe3485c6cbff2cb23c86a7d",
+  "stage_b_seal_sha256": "f658c308a7609e01699b00d474fbb063b4dcff4d7099a1bb4b3f08f95f24ad3d",
+  "status": "EXPLORATORY_REPLAY_COMPLETE",
+  "systems": [
+    {
+      "ba": 0.5533596837944664,
+      "defined_products": 3,
+      "fn": 8,
+      "fp": 30,
+      "harm_groups": 0,
+      "harms": 0,
+      "macro_ba": 0.5166666666666667,
+      "n": 78,
+      "net_correct": 0,
+      "repair_groups": 0,
+      "repairs": 0,
+      "system": "H12",
+      "tn": 25,
+      "tp": 15
+    },
+    {
+      "ba": 0.5715415019762846,
+      "defined_products": 3,
+      "fn": 8,
+      "fp": 28,
+      "harm_groups": 0,
+      "harms": 0,
+      "macro_ba": 0.5362745098039216,
+      "n": 78,
+      "net_correct": 2,
+      "repair_groups": 2,
+      "repairs": 2,
+      "system": "Archived G+C",
+      "tn": 27,
+      "tp": 15
+    },
+    {
+      "ba": 0.5533596837944664,
+      "defined_products": 3,
+      "fn": 8,
+      "fp": 30,
+      "harm_groups": 0,
+      "harms": 0,
+      "macro_ba": 0.5166666666666667,
+      "n": 78,
+      "net_correct": 0,
+      "repair_groups": 0,
+      "repairs": 0,
+      "system": "Distance margin",
+      "tn": 25,
+      "tp": 15
+    }
+  ],
+  "target": "G1C FIRST human surface_abrasion_visible; official types excluded",
+  "training_or_feature_extraction": false,
+  "uncertain_or_na": 2
+}

@@ -1,0 +1,5 @@
+comparison,views,groups,products
+new_repairs_not_in_old,0,0,0
+old_repairs_lost_by_new,2,2,1
+new_harms_not_in_old,0,0,0
+old_harms_avoided_by_new,0,0,0

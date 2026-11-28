@@ -1,0 +1,9 @@
+product,flip_direction,views,groups,repairable_views,harmful_views,comparable_cross_group_pairs,larger_margin_prefers_repairable,smaller_nearest_distance_prefers_repairable,reference_0_5
+switch,0->1,15,9,6,9,53,0.6037735849056604,0.4339622641509434,0.5
+switch,1->0,0,0,0,0,0,,,
+terminalblock,0->1,0,0,0,0,0,,,
+terminalblock,1->0,3,3,3,0,0,,,
+woodstick,0->1,0,0,0,0,0,,,
+woodstick,1->0,15,10,7,8,55,0.5818181818181818,0.5636363636363636,0.5
+zipper,0->1,1,1,0,1,0,,,
+zipper,1->0,3,2,3,0,0,,,

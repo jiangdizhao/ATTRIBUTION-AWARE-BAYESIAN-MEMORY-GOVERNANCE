@@ -1,0 +1,15 @@
+{
+  "baseline_head": "08022731d63f1a68eb5489b41e3a3e6263691b3b",
+  "d_eval_labels_read": false,
+  "dcal_calibration_sha256": "d17584034a51e74c0af0b31fae93df4e9f614fc052b366a3a930a2dc8dca1eee",
+  "dcal_seal_sha256": "d1cd117e62fb8ba2795bbffa15ea997241f99973ee2070d85d7a9cd5d66dfdce",
+  "new_tau": null,
+  "official_types_read": false,
+  "old_gc_threshold": 0.13427106796176047,
+  "prediction_count": 80,
+  "prediction_sha256": "88729e7e15068fe66101898ddfdef735c55e5a55bbe3485c6cbff2cb23c86a7d",
+  "schema": "lp.d6.p3.g1c.margin-replay.stage-b.v1",
+  "stage_a_scores_sha256": "5ba54c78098074ba7dc7f5e6d376df63c4b63c6cb3b33c595259242d77346818",
+  "stage_a_seal_sha256": "d8b0248f6b8b68b05478ed2722f01dae966d3ebb534cc44b9471481332c82c37",
+  "status": "SEALED_LABEL_FREE_DEVAL_PREDICTIONS"
+}

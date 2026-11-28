@@ -1,0 +1,55 @@
+{
+  "calibration_objective": "maximize product-equal repair; product-equal harm<=0.05; then lower harm; then larger tau",
+  "candidate_count": 37,
+  "candidate_csv_sha256": "6b785d53ad85643693439e93e69778d4fa42e6a7000ee0f576b9a926ff47d582",
+  "chosen_product_equal_harm": 0.0,
+  "chosen_product_equal_repair": 0.0,
+  "d_eval_annotation_or_evaluator_file_opened": false,
+  "dcal_annotation_sha256": "261a7a1bf814a56db4407b4101c98c906757cb21e386d65d038437e26bb31e38",
+  "dcal_binary_views": 36,
+  "dcal_first_join_sha256": "3d783dc5b1be614a312a5f92fe8d30c2ff90db595e8f29972dc9e9014c95a4cd",
+  "dcal_products": {
+    "toy_brick": {
+      "absent": 13,
+      "binary": 18,
+      "groups": 10,
+      "h12_correct": 5,
+      "h12_wrong": 13,
+      "present": 5,
+      "states": {
+        "absent_assessable": 13,
+        "present": 5,
+        "unobservable_or_uncertain": 2
+      },
+      "views": 20
+    },
+    "usb": {
+      "absent": 11,
+      "binary": 18,
+      "groups": 10,
+      "h12_correct": 9,
+      "h12_wrong": 9,
+      "present": 7,
+      "states": {
+        "absent_assessable": 11,
+        "present": 7,
+        "unobservable_or_uncertain": 2
+      },
+      "views": 20
+    }
+  },
+  "dcal_queue_sha256": "95263d09fd7eb9e676e0d5f96fc6be491a27b10113f650e2d8ff9966900e6703",
+  "dcal_unique_views": 40,
+  "official_types_read": false,
+  "old_gc_calibration_sha256": "68dfc4abeb5912a6b259a7186697f8194085ef1b1b6b144a1109c57512e510a3",
+  "old_gc_threshold": 0.13427106796176047,
+  "old_gc_threshold_kind": "FINITE",
+  "rule": "reuse original global nearest anchor iff original confidence gate passes and abs(d_P-d_A)>=tau",
+  "schema": "lp.d6.p3.g1c.margin-replay.calibration.v1",
+  "snapshot_manifest_sha256": "955456c62a9ac4a91d2846501541f18840626c4be3aec388a7e93d87f75a70cc",
+  "stage_a_prediction_sha256": "5ba54c78098074ba7dc7f5e6d376df63c4b63c6cb3b33c595259242d77346818",
+  "status": "CALIBRATED",
+  "tau": null,
+  "threshold_kind": "NEVER_REUSE",
+  "within_product_aggregation": "equal mean across registered groups with defined rate"
+}

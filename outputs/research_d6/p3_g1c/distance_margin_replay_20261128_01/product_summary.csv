@@ -1,0 +1,5 @@
+product,binary_n,present,absent,H12_BA,H12_FP,H12_FN,H12_repairs,H12_repair_groups,H12_harms,H12_harm_groups,Archived G+C_BA,Archived G+C_FP,Archived G+C_FN,Archived G+C_repairs,Archived G+C_repair_groups,Archived G+C_harms,Archived G+C_harm_groups,Distance margin_BA,Distance margin_FP,Distance margin_FN,Distance margin_repairs,Distance margin_repair_groups,Distance margin_harms,Distance margin_harm_groups
+switch,20,10,10,0.6,1,7,0,0,0,0,0.6,1,7,0,0,0,0,0.6,1,7,0,0,0,0
+terminalblock,20,3,17,0.5,17,0,0,0,0,0,0.5588235294117647,15,0,2,2,0,0,0.5,17,0,0,0,0,0
+woodstick,19,10,9,0.45,9,1,0,0,0,0,0.45,9,1,0,0,0,0,0.45,9,1,0,0,0,0
+zipper,19,0,19,,3,0,0,0,0,0,,3,0,0,0,0,0,,3,0,0,0,0,0

@@ -1,0 +1,4 @@
+system,n,tp,tn,fp,fn,ba,repairs,repair_groups,harms,harm_groups,net_correct,macro_ba,defined_products
+H12,78,15,25,30,8,0.5533596837944664,0,0,0,0,0,0.5166666666666667,3
+Archived G+C,78,15,27,28,8,0.5715415019762846,2,2,0,0,2,0.5362745098039216,3
+Distance margin,78,15,25,30,8,0.5533596837944664,0,0,0,0,0,0.5166666666666667,3

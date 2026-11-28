@@ -1,0 +1,10 @@
+{
+  "calibration_sha256": "d17584034a51e74c0af0b31fae93df4e9f614fc052b366a3a930a2dc8dca1eee",
+  "candidate_csv_sha256": "6b785d53ad85643693439e93e69778d4fa42e6a7000ee0f576b9a926ff47d582",
+  "chosen_tau": null,
+  "d_eval_labels_opened": false,
+  "dcal_join_sha256": "3d783dc5b1be614a312a5f92fe8d30c2ff90db595e8f29972dc9e9014c95a4cd",
+  "dcal_labels_opened_after_stage_a_seal": true,
+  "status": "SEALED_DCAL_MARGIN_THRESHOLD",
+  "threshold_kind": "NEVER_REUSE"
+}
