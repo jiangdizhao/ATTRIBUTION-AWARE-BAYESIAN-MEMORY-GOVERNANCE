@@ -1,3 +1,17 @@
+## 最新研究状态（2026-12-06）
+
+**当前有效战略计划：** [Last Paper 四个月计划 v1.2](Last_Paper_Four_Month_Research_Execution_Plan_2026-11_to_2027-02_v1_2.md)。Direction A 与 ABMG 是并行研究路线，各自遵循已批准的范围和数据权限。
+
+- **P1-A：** 准备报告记录为 CONTRACT_PREPARED / FEATURE_DERIVATION_HOLD。后续 A-I 获准复用已有特征缓存进行 CPU 开发实验；这没有授权重新提取特征，也没有解除确认集限制。
+- **A-I：** INCONCLUSIVE；目前是小样本开发证据，不是独立确认或跨产品泛化确认。参见 [P1-A 准备报告](research_preparation/p1a_context_a_i/P1A_CONTEXTUAL_EVIDENCE_PREPARATION.md)、[A-I 报告](research_preparation/p1a_context_a_i/AI_CONTEXTUAL_EVIDENCE_AND_LEARNING_SCREEN.md)和[Direction A 归档索引](research_preparation/p1a_context_a_i/ARCHIVE_INDEX.md)。
+- **M0：** 已恢复前作来源与运行收据并完成代码核对；严格历史重跑仍为 NOT_RUN。
+- **M1-W1-R1：** 两个获准产品的实验记录为 SEALED_COMPLETE，协议为 protocol_adapted_P0，不是历史 query tape 的严格复现。B1 在两产品上提高 AUROC/AP、降低 BER，同时 FPR 上升；B2 与 B1 指标相同，Type 地址合并拒绝为零，故本轮没有测得独立地址机制增益。
+- **M1-W1 Synthetic：** 合成机制报告记录测试通过；不构成真实数据效果证据。
+
+ABMG 最新材料： [M0 报告](research_preparation/abmg_m1w1_archive/M0_PREVIOUS_PAPER_BASELINE_RECOVERY.md)、[M1-W1 Synthetic 报告](research_preparation/abmg_m1w1_archive/M1W1_EVIDENCE_ADMISSION_AND_CONSOLIDATION.md)、[M1-W1-R1 报告](research_preparation/abmg_m1w1_archive/M1W1_R1_REAL_DATA_EXPERIMENT.md)、[聚合结果](research_preparation/abmg_m1w1_archive/campaign_metrics_summary.json)和[ABMG 归档索引](research_preparation/abmg_m1w1_archive/ARCHIVE_INDEX.md)。
+
+**后续状态：** A-I-R1 与 M1-W2 均为 PROPOSED / NOT_RUN。此状态段是最新进度入口；下方历史主体保留原样，不再单独作为最新进度的唯一依据。本次更新没有新增实验、数据访问或资源授权。
+
 # Last Paper — Current Research Handoff
 
 **Updated:** 2026-11-13  
