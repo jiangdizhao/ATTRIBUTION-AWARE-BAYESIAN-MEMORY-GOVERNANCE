@@ -1,0 +1,118 @@
+{
+  "configuration_capture": "post-run audit snapshot generated from fixed runner constants and sealed receipts; it is not a pre-run config seal",
+  "data_roles": {
+    "D_fit": {
+      "absent_assessable": 25,
+      "binary_initialization": 52,
+      "present": 27,
+      "total": 54,
+      "uncertain": 2
+    },
+    "E2_registered_features": 102,
+    "P3_D_eval_repeat_pairs": 6,
+    "P3_D_eval_unique_views": 80,
+    "W_X_state_isolation": true,
+    "cross_protocol_role_overlap": {
+      "W_feedback_ids_also_X_future": 6,
+      "X_feedback_ids_also_W_future": 6,
+      "cross_protocol_note": "Role overlaps are retained as separately replayed W/X counterfactuals; labels and learner states are never shared across protocol models."
+    },
+    "per_protocol": {
+      "feedback_events": 12,
+      "future_registered_groups": 12,
+      "future_views": 24
+    },
+    "same_group_feedback_future_overlap": false
+  },
+  "evaluation": {
+    "confirmatory_or_D_conf": false,
+    "future_labels_read_only_after_trajectory_receipt_validation": true,
+    "metrics": [
+      "product_macro_BA",
+      "product_macro_AP",
+      "repair",
+      "harm",
+      "coverage"
+    ],
+    "other_protocol": "W reported separately",
+    "primary": "X checkpoint 12 RC_Diff vs Global_CLS"
+  },
+  "feature_contract": {
+    "backbone": "frozen DINOv2 ViT-L/14 Register",
+    "joint_global_definition": "Global Patch Mean",
+    "novelty_roi": {
+      "context": "clipped 5x5 outer ring minus selected 3x3; invalid padding excluded",
+      "require_fully_valid": true,
+      "score": "mean(1-cos(patch, mean_valid_patch))",
+      "tie_break": "row-major first",
+      "window": "3x3"
+    },
+    "preprocessing": "448x448 letterbox; 32x32 row-major grid; 1024-D patch tokens",
+    "random_projection": {
+      "2048_to_1024_seed": 20261201,
+      "3072_to_1024_seed": 20261202,
+      "generator": "PCG64 Gaussian matrix with reduced QR"
+    },
+    "representations": [
+      "Global_CLS",
+      "Global_Patch_Mean",
+      "ROI",
+      "Context",
+      "RC_Concat",
+      "RC_Diff",
+      "Joint_Global_ROI_Context"
+    ]
+  },
+  "learner": {
+    "MIL": "NOT_RUN",
+    "baseline": "D-fit-only B0 / no update",
+    "event_order": "predict all required views, durably seal, reveal legal feedback, then update",
+    "features_exposed_to_learner": "vectors and legal revealed binary attribute labels only",
+    "labels": {
+      "absent_assessable": 0,
+      "present": 1,
+      "uncertain_or_not_applicable": "masked; never negative"
+    },
+    "primary": "RecursiveRidgeLearner",
+    "primary_lambda": 1.0,
+    "sensitivity": {
+      "lambdas": [
+        0.1,
+        10.0
+      ],
+      "representations": [
+        "Global_CLS",
+        "RC_Diff"
+      ]
+    },
+    "standardization": "D-fit only",
+    "threshold": 0.5
+  },
+  "provenance": {
+    "feedback_tape_sha256": "13561809074aad72e2f13289723ccba8addc4768395480c50d3173abf66e8cc1",
+    "projection_matrix_sha256": "0dc020d751951d1805e0b4aeaa86c1c339059e01e9b5e7e4da39f79e58b156ff",
+    "registered_input_files_sha256": {
+      "outputs\\research_d6\\p2\\e2a1\\canonical_manifest.csv": "0fca669b4f69ed2071b4f4c0ce8f60728c6bd0e6efe126be580f23037b748133",
+      "outputs\\research_d6\\p2\\e2a1\\dinov2\\feature_manifest.csv": "3588bab021a9cd8043d663c1d6ce46f366f89f89802fb1ac928dfae3360efddf",
+      "outputs\\research_d6\\p2\\e2a1\\registered_input_manifest.csv": "820947acd834aad337f1c46587051f3f4f9bdee6b174dcc2c89de0bb43830e63",
+      "outputs\\research_d6\\p3_g1a\\run_20261121_01\\item_feature_receipts_retry_01.csv": "9401997b4147775ed93e3291771960ed5f196fe3bc4d81e24bf56e67b5c83455",
+      "outputs\\research_d6\\p3_g1b\\run_20261121_01\\annotation_queue.csv": "95263d09fd7eb9e676e0d5f96fc6be491a27b10113f650e2d8ff9966900e6703",
+      "outputs\\research_d6\\p3_g1b\\run_20261121_01\\image_mapping.csv": "6bf2f1baf5e5e7612ae49db8739db6f06af8692464300c36d01944d377dd9779",
+      "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\annotation_queue.csv": "23f3d1084006fd4f1e5f221225ec77862be3facc8713e3bf3592ce448ff3476e",
+      "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\blind_repeat_mapping.csv": "fc9ac7e674039a7f4b2083458b0bf46666f7e9a62211253bccd733dad92a98c5",
+      "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\p1_gate0_draft\\D6_P1_WX_role_map_feedback_tape.csv": "13561809074aad72e2f13289723ccba8addc4768395480c50d3173abf66e8cc1",
+      "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\selection_manifest.csv": "c0def1f598d38ea68c78da028958f7ee030a7bdf21528d5a249fe8f8a6f81b7f"
+    },
+    "representation_manifest_sha256": "d781acd1c391116e33318f42f10305f24b41a9b31681ccb57153b33bf4b9a6d4",
+    "stage_a_seal_sha256": "4a7e309e44319a6edd989fd22ccbba1d6f0e8d164a9b1cff6d3329be2a109a1e",
+    "trajectory_receipt_sha256": "5224c2421e693a2f5baef4cd527fafa5b1b877a37b130419434f2922df6102f8"
+  },
+  "runtime": {
+    "cpu_only": true,
+    "cuda_visible_devices": "",
+    "new_feature_extraction": false,
+    "new_images_or_masks": false,
+    "thread_limit": 2
+  },
+  "schema": "LP-A-I-run-configuration.v1"
+}

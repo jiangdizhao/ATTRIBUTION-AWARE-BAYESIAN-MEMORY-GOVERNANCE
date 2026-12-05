@@ -1,0 +1,28 @@
+{
+  "annotation_or_point_inputs_read": false,
+  "e2_ddev_count": 48,
+  "e2_dfit_count": 54,
+  "e2_registered_count": 102,
+  "e2_roi_sha256": "1a3b2288fef92cead647652341ff05fa24f78032fc8643113129a7dda9542570",
+  "input_file_sha256": {
+    "outputs\\research_d6\\p2\\e2a1\\canonical_manifest.csv": "0fca669b4f69ed2071b4f4c0ce8f60728c6bd0e6efe126be580f23037b748133",
+    "outputs\\research_d6\\p2\\e2a1\\dinov2\\feature_manifest.csv": "3588bab021a9cd8043d663c1d6ce46f366f89f89802fb1ac928dfae3360efddf",
+    "outputs\\research_d6\\p2\\e2a1\\registered_input_manifest.csv": "820947acd834aad337f1c46587051f3f4f9bdee6b174dcc2c89de0bb43830e63",
+    "outputs\\research_d6\\p3_g1a\\run_20261121_01\\item_feature_receipts_retry_01.csv": "9401997b4147775ed93e3291771960ed5f196fe3bc4d81e24bf56e67b5c83455",
+    "outputs\\research_d6\\p3_g1b\\run_20261121_01\\annotation_queue.csv": "95263d09fd7eb9e676e0d5f96fc6be491a27b10113f650e2d8ff9966900e6703",
+    "outputs\\research_d6\\p3_g1b\\run_20261121_01\\image_mapping.csv": "6bf2f1baf5e5e7612ae49db8739db6f06af8692464300c36d01944d377dd9779",
+    "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\annotation_queue.csv": "23f3d1084006fd4f1e5f221225ec77862be3facc8713e3bf3592ce448ff3476e",
+    "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\blind_repeat_mapping.csv": "fc9ac7e674039a7f4b2083458b0bf46666f7e9a62211253bccd733dad92a98c5",
+    "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\p1_gate0_draft\\D6_P1_WX_role_map_feedback_tape.csv": "13561809074aad72e2f13289723ccba8addc4768395480c50d3173abf66e8cc1",
+    "research_pilot\\LP_W1_D5R_IMAGE_PILOT_V2_2V\\selection_manifest.csv": "c0def1f598d38ea68c78da028958f7ee030a7bdf21528d5a249fe8f8a6f81b7f"
+  },
+  "p3_authorized_d_eval_unique_count": 80,
+  "p3_geometry_sha256": "ffe692d1afff98f8d3f2845afe4158a05f8c085bd01e0bc7a6a4d799b7442d67",
+  "p3_roi_sha256": "8b063bcdcb8f5bb88b0bb51bbefb2e5ea3e2e69705159333cb2fa4afecfe4d27",
+  "phase": "A-I Stage A, label-blind feature/ROI freeze",
+  "projection_file_sha256": "0dc020d751951d1805e0b4aeaa86c1c339059e01e9b5e7e4da39f79e58b156ff",
+  "representation_file_sha256": "76fa889f1aca88f05b375833a20e56637e0c15d2fef8c27ec1f52751dbcc49c0",
+  "representation_manifest_sha256": "d781acd1c391116e33318f42f10305f24b41a9b31681ccb57153b33bf4b9a6d4",
+  "sealed_utc": "2026-12-02T03:42:43+00:00",
+  "source_sha_overlap_e2_p3": 0
+}

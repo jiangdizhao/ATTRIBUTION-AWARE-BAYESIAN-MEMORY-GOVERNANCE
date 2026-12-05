@@ -1,0 +1,5 @@
+product,present_first_total,valid_present_point_count,main_point_count,main_point_hit_count,main_point_hit_rate,main_mean_random_hit_probability,main_mean_novelty_distance_px,main_mean_random_distance_px,main_registered_group_count,known_repeat_disagreement_count
+switch,10,10,10,1,0.1,0.01,123.856685815,178.611350351,6,0
+terminalblock,3,3,3,0,0,0.01,88.2170712301,169.077431759,2,0
+woodstick,10,10,10,0,0,0.01,294.238671229,221.54519989,6,0
+zipper,0,0,0,0,,,,,0,0

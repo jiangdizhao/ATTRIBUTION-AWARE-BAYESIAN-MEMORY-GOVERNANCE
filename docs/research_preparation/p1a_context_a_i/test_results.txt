@@ -1,0 +1,19 @@
+test_empty_context_ring_is_not_zero_filled (__main__.ContextContractTests.test_empty_context_ring_is_not_zero_filled) ... ok
+test_evaluator_label_change_cannot_mutate_sealed_prediction_bytes (__main__.ContextContractTests.test_evaluator_label_change_cannot_mutate_sealed_prediction_bytes) ... ok
+test_feedback_label_reader_does_not_parse_other_future_states (__main__.ContextContractTests.test_feedback_label_reader_does_not_parse_other_future_states) ... ok
+test_four_state_unknowns_are_not_binary_negatives (__main__.ContextContractTests.test_four_state_unknowns_are_not_binary_negatives) ... ok
+test_letterbox_geometry_generates_patch_center_mask (__main__.ContextContractTests.test_letterbox_geometry_generates_patch_center_mask) ... ok
+test_no_full_valid_window_fails_closed (__main__.ContextContractTests.test_no_full_valid_window_fails_closed) ... ok
+test_novelty_tie_uses_row_major_first_window (__main__.ContextContractTests.test_novelty_tie_uses_row_major_first_window) ... ok
+test_point_coordinate_boundaries_and_invalid_mask (__main__.ContextContractTests.test_point_coordinate_boundaries_and_invalid_mask) ... ok
+test_prediction_is_durably_sealed_before_feedback_callback (__main__.ContextContractTests.test_prediction_is_durably_sealed_before_feedback_callback) ... ok
+test_projection_seed_is_deterministic (__main__.ContextContractTests.test_projection_seed_is_deterministic) ... ok
+test_random_window_probability_is_exact_enumeration (__main__.ContextContractTests.test_random_window_probability_is_exact_enumeration) ... ok
+test_recursive_ridge_matches_direct_augmented_ridge_solution (__main__.ContextContractTests.test_recursive_ridge_matches_direct_augmented_ridge_solution) ... ok
+test_roi_and_context_are_disjoint_and_respect_validity (__main__.ContextContractTests.test_roi_and_context_are_disjoint_and_respect_validity) ... ok
+test_same_registered_group_cannot_cross_feedback_future (__main__.ContextContractTests.test_same_registered_group_cannot_cross_feedback_future) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.022s
+
+OK
