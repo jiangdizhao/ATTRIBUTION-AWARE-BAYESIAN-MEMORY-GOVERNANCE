@@ -1,0 +1,7 @@
+product,branch,feedback_events,mask_events_consumed_by_branch,mask_candidate_slots_32_per_valid_event,native_candidates_before_spatial,native_candidates_after_spatial,candidates_removed_by_mask_counter,mask_top32_positive_intersections,inserted,merged,replaced,skipped,final_anchor_count,zero_effective_write_events,b2_address_merge_refusals,counter_semantics
+porcelain_doll,B0,113,0,,3616,3616,0,0,1024,18,807,1767,1024,0,,B0 does not consume Mask; zero counters are recorded branch values.
+porcelain_doll,B1,113,36,1152,3616,2655,961,191,1024,14,324,1293,1024,0,,After-spatial count requires native gate and positive Mask overlap; removed counter is not pure geometric filtering.
+porcelain_doll,B2,113,36,1152,3616,2655,961,191,1024,14,324,1293,1024,0,0,Same candidate semantics as B1; address refusal is separately counted.
+sim_card_set,B0,113,0,,3616,3616,0,0,1024,22,872,1698,1024,0,,B0 does not consume Mask; zero counters are recorded branch values.
+sim_card_set,B1,113,56,1792,3616,2226,1390,402,1024,31,374,797,1024,1,,After-spatial count requires native gate and positive Mask overlap; removed counter is not pure geometric filtering.
+sim_card_set,B2,113,56,1792,3616,2226,1390,402,1024,31,374,797,1024,1,0,Same candidate semantics as B1; address refusal is separately counted.

@@ -1,0 +1,234 @@
+{
+  "experiment": "LP-M1-W1-R1 Real-IAD P0",
+  "protocol": "protocol_adapted_P0",
+  "completion": {
+    "campaign_evaluation": "COMPLETE",
+    "campaign_manifest": "SEALED_COMPLETE",
+    "strict_historical_replay": "NOT_RUN",
+    "M1_W2": "PROPOSED / NOT_RUN"
+  },
+  "scope": {
+    "products": 2,
+    "groups": 1515,
+    "views": 7575,
+    "evaluation_unit": "registered five-view object group",
+    "group_score": "maximum of five view scores",
+    "group_label": "positive if any view is positive",
+    "prediction_rule": "group_max_score >= branch_threshold",
+    "support_normals_per_product": 4,
+    "separate_C64_normal_calibration_per_product": 64,
+    "feedback_events_per_product": 113,
+    "total_binary_feedback_events": 226,
+    "valid_mask_feedback": {
+      "porcelain_doll": 36,
+      "sim_card_set": 56,
+      "total": 92
+    }
+  },
+  "source_note": "Copied from existing campaign_evaluation.json aggregates and the existing R1 report; no evaluator rerun and no metric recalculation.",
+  "macro_mean_by_branch_recorded": {
+    "B0": {
+      "AP": 0.9425215293785176,
+      "AUROC": 0.8855337145774662,
+      "BER": 0.2302118901337596,
+      "FNR": 0.09512024246485631,
+      "FPR": 0.3653035378026629
+    },
+    "B1": {
+      "AP": 0.9620138919653711,
+      "AUROC": 0.9246755640682034,
+      "BER": 0.21267922974511935,
+      "FNR": 0.04365738131863111,
+      "FPR": 0.3817010781716076
+    },
+    "B2": {
+      "AP": 0.9620138919653711,
+      "AUROC": 0.9246755640682034,
+      "BER": 0.21267922974511935,
+      "FNR": 0.04365738131863111,
+      "FPR": 0.3817010781716076
+    }
+  },
+  "products": [
+    {
+      "product": "porcelain_doll",
+      "views": 3790,
+      "groups": 758,
+      "positive_groups": 517,
+      "negative_groups": 241,
+      "feedback_events": 113,
+      "queried_defects": 36,
+      "valid_mask_feedback": 36,
+      "type_bound_defect_events": 36,
+      "B2_address_merge_refusals": 0,
+      "unique_query_event_count_from_campaign_evaluation": 113,
+      "metrics": {
+        "B0": {
+          "AUROC": 0.8305336404568329,
+          "AP": 0.9139732346345488,
+          "BER": 0.25800781720266136,
+          "FPR": 0.3651452282157676,
+          "FNR": 0.15087040618955513,
+          "confusion": {
+            "TP": 439,
+            "TN": 153,
+            "FP": 88,
+            "FN": 78
+          }
+        },
+        "B1": {
+          "AUROC": 0.8924131399632416,
+          "AP": 0.9452974250917334,
+          "BER": 0.22872942366188592,
+          "FPR": 0.38589211618257263,
+          "FNR": 0.07156673114119923,
+          "confusion": {
+            "TP": 480,
+            "TN": 148,
+            "FP": 93,
+            "FN": 37
+          }
+        },
+        "B2": {
+          "AUROC": 0.8924131399632416,
+          "AP": 0.9452974250917334,
+          "BER": 0.22872942366188592,
+          "FPR": 0.38589211618257263,
+          "FNR": 0.07156673114119923,
+          "confusion": {
+            "TP": 480,
+            "TN": 148,
+            "FP": 93,
+            "FN": 37
+          }
+        }
+      },
+      "final_thresholds": {
+        "B0": 0.3829563558101654,
+        "B1": 0.3388809263706207,
+        "B2": 0.3388809263706207
+      },
+      "normal_memory_final": {
+        "accepted_patches": 632,
+        "STM": 632,
+        "LTM": 0,
+        "buffer": 0,
+        "feedback_events": 77,
+        "allocated_state_bytes": 5193792,
+        "byte_ceiling": 2147483648
+      },
+      "view_label_disagreement_groups": 446,
+      "native_parity_first20_groups": {
+        "status": "PASS",
+        "groups": 20,
+        "views": 100,
+        "max_abs_patch_delta_error": 1.1827796697616577e-7
+      }
+    },
+    {
+      "product": "sim_card_set",
+      "views": 3785,
+      "groups": 757,
+      "positive_groups": 508,
+      "negative_groups": 249,
+      "feedback_events": 113,
+      "queried_defects": 56,
+      "valid_mask_feedback": 56,
+      "type_bound_defect_events": 56,
+      "B2_address_merge_refusals": 0,
+      "unique_query_event_count_from_campaign_evaluation": null,
+      "reported_query_tape_event_count": 113,
+      "metrics": {
+        "B0": {
+          "AUROC": 0.9405337886980996,
+          "AP": 0.9710698241224864,
+          "BER": 0.20241596306485785,
+          "FPR": 0.3654618473895582,
+          "FNR": 0.03937007874015748,
+          "confusion": {
+            "TP": 488,
+            "TN": 158,
+            "FP": 91,
+            "FN": 20
+          }
+        },
+        "B1": {
+          "AUROC": 0.9569379881731651,
+          "AP": 0.9787303588390089,
+          "BER": 0.19662903582835278,
+          "FPR": 0.37751004016064255,
+          "FNR": 0.015748031496062992,
+          "confusion": {
+            "TP": 500,
+            "TN": 155,
+            "FP": 94,
+            "FN": 8
+          }
+        },
+        "B2": {
+          "AUROC": 0.9569379881731651,
+          "AP": 0.9787303588390089,
+          "BER": 0.19662903582835278,
+          "FPR": 0.37751004016064255,
+          "FNR": 0.015748031496062992,
+          "confusion": {
+            "TP": 500,
+            "TN": 155,
+            "FP": 94,
+            "FN": 8
+          }
+        }
+      },
+      "final_thresholds": {
+        "B0": 0.4419068694114685,
+        "B1": 0.4082838296890259,
+        "B2": 0.40828385949134827
+      },
+      "normal_memory_final": {
+        "accepted_patches": 536,
+        "STM": 536,
+        "LTM": 0,
+        "buffer": 0,
+        "feedback_events": 57,
+        "allocated_state_bytes": 4407360,
+        "byte_ceiling": 2147483648
+      },
+      "view_label_disagreement_groups": 160,
+      "native_parity_first20_groups": {
+        "status": "PASS",
+        "groups": 20,
+        "views": 100,
+        "max_abs_patch_delta_error": 7.82310962677002e-8,
+        "max_abs_score_error": 5.960464477539063e-8
+      }
+    }
+  ],
+  "scientific_state_and_limits": [
+    "B1 improved AUROC/AP and reduced BER on both authorized source-side products, with increased FPR.",
+    "B2 equals B1 on the recorded metrics; Type-bound defect evidence was present but B2 address merge refusals were zero, so independent address-constraint gain was not measured.",
+    "Two products only; preliminary evidence without confidence intervals or an independent repeated run.",
+    "Adapted P0, not strict historical replay: the historical query-role tape and earlier porcelain journal/private-feedback receipts were unavailable.",
+    "The run manifest lacks full argv and runtime workspace code hash; current code is not proven byte-identical to the executed adapter.",
+    "A failed prior attempt re-disclosed one queried normal event and stopped before any feedback update; event identity is omitted.",
+    "Full threshold trajectories, tapes, per-view labels, and private receipts remain local-only.",
+    "M1-W2 is PROPOSED / NOT_RUN."
+  ],
+  "candidate_count_semantics": {
+    "source": "campaign_evaluation.json rich_feedback_stats; field definitions in scripts/research_abmg/m1w1/core.py",
+    "valid_mask_slots": "92 valid Mask feedback events × 32 Top-32 candidates = 2,944 slots.",
+    "positive_mask_intersections": "593 recorded overlaps (191 porcelain_doll + 402 sim_card_set), counted before native-gate filtering.",
+    "all_feedback_candidates": "226 feedback events × 32 = 7,232 native candidates before spatial processing.",
+    "selected_after_processing": "4,881 recorded native_candidates_after_spatial (2,655 + 2,226); selected candidates also require native_gate_passed, so this is not a pure Mask-only retained count.",
+    "removed_counter": "2,351 recorded candidates_removed_by_mask (961 + 1,390); code defines this as before minus selected, so it includes native-gate and Mask filtering effects.",
+    "semantics_status": "FIELD_SEMANTICS_VERIFIED_WITH_CODE"
+  },
+  "provenance": {
+    "previous_paper_commit": "45f9ba81437003b519d1f217ba3268a5d2f13201",
+    "encoder": "DINOv2 ViT-L/14 Reg4",
+    "checkpoint_sha256": "36e4deffbaef061a2576705b0c36f93621e2ae20bf6274694821b0b492551b51",
+    "runtime": "torch environment; PyTorch 2.0.1+cu117; CUDA 11.7; RTX 3090 Ti; dinov3 not used",
+    "current_adapter_runtime_hash": null,
+    "original_argv": null,
+    "limitation": "The run manifest lacks full argv and a runtime workspace code hash."
+  }
+}
