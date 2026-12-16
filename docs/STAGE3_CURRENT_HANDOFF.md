@@ -1,3 +1,12 @@
+## Direction A 可行性更新（2026-12-16）
+
+- **G1C：** `G1C_COMPLETE_DEV`。开发评价中的 G+C 有 2 次修复、0 次伤害，两次修复均来自 `terminalblock` 的负锚；G1C 距离差回放因 D-cal 有限阈值无正修复而选择 `Never Reuse`。这是有限开发结果，不是本轮关系更新与 1-NN 配对比较。
+- **A-I：** 仍为 `INCONCLUSIVE`，只支持小样本开发观察。
+- **A-I-R1：** `PROPOSED / NOT_RUN`；未找到独立执行结果。
+- **Relation vs NN：** 可行性核查已完成；主配对实验未执行。核查范围为已授权 E2-A1/A-I 的 102 项特征缓存及先前 P3/G1C 开发曝光记录，不是对底层全部数据集的普查。在此范围内，可用未曝光目标产品数为 **0**。A-I X 与 G1C/P3 目标产品均已用于既有开发评价，不能重新包装为独立确认。
+- **结论：** `INSUFFICIENT EVIDENCE`。这是当前数据曝光、标签与缓存不足的结论，不是算法失败。
+- **恢复条件：** 事前冻结与拟合、反馈、选参产品隔离的多个新目标产品及登记组；取得相同 DINOv2 特征缓存和具备正负支持的人工属性标签；为典型正例与近边界负例固定可追溯的盲选依据；在查看新目标结果前约定最小实际改善和伤害容忍界。详细事实与拟议协议见 [可行性报告](research_preparation/p1a_relation_vs_nn/RELATION_VS_NN_FEASIBILITY_REPORT.md) 和 [实验方案](research_preparation/p1a_relation_vs_nn/EXPERIMENT_PROPOSAL.md)。
+
 ## 最新研究状态（2026-12-06）
 
 **当前有效战略计划：** [Last Paper 四个月计划 v1.2](Last_Paper_Four_Month_Research_Execution_Plan_2026-11_to_2027-02_v1_2.md)。Direction A 与 ABMG 是并行研究路线，各自遵循已批准的范围和数据权限。
