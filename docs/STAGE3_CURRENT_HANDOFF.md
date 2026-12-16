@@ -10,6 +10,16 @@
 - **?????** ??????? P1B ???? SHA ??? Stage A ?? SHA ???13 ? A3 ???????? A-I ?????????????? 4.64e-12???????????????
 - **???** `docs/research_preparation/p1a_r1_mechanism/`??????Point ????????????????????????Point ???????????? local-only??? Git-ignored ???
 
+## ABMG M1-W2-R1 最新状态（2026-12-16）
+
+- **M1-W1-R1：** 两个授权开发产品的既有实验已完成并封存；本轮未重跑。
+- **M1-W2 历史封存分析：** 旧结果的共用阈值重分类已完成，继续作为历史参照。它不等于 Mask-vs-Count 主比较。
+- **M1-W2-R1 匹配实验：** `20261216_01` 已在 `porcelain_doll` 与 `sim_card_set` 完成四臂同流并 `SEALED_COMPLETE`。实验身份为 **R2 — NEW_MATCHED_DEVELOPMENT_RUN**。旧 R1 数值没有混入本次主端点；不声称严格历史重建。
+- **主比较：** `B-mask-fixed` 对 `B-count-fixed` 已可估计并已执行。等产品宏平均对象组 AUROC 差为 **+0.012975**，配对 25 组 circular moving-block bootstrap 95% CI 为 **[+0.007078, +0.019306]**。两产品点估计均为正；sim_card_set 产品区间跨零。
+- **科学判定：** 支持这条冻结双产品开发流中固定 `β(E)` 规则下的有限空间排序增量。独立校准后宏平均 BER/FPR 对 Mask 不利，硬判定表现对阈值日历敏感；不据此声称稳健部署收益或跨产品普遍效果。
+- **状态与数据：** C0 normal memory 为四臂共享的正常状态轨迹；C1 signed correction bank 是各臂独立的正负纠正记忆。全局封存前未读测试标签，未读 Type/未查询 Mask；92 个已查询缺陷 Mask 均有效。20 个特征/派生缓存文件及 18 个 C0/C1 快照校验通过。逐行预测、标签关联、Mask、特征、快照仅本地 local-only。
+- **归档：** [M1-W2-R1 归档索引](research_preparation/abmg_m1w2_r1_archive/README.md)、[完整报告](research_preparation/abmg_m1w2_r1_archive/M1W2_R1_MASK_VS_COUNT_REPORT.md)及[缓存合同](research_preparation/abmg_m1w2_r1_archive/REPLAY_CACHE_CONTRACT.md)。本轮到此停止，没有启动其他研究任务。
+
 ## Direction A 可行性更新（2026-12-16）
 
 - **G1C：** `G1C_COMPLETE_DEV`。开发评价中的 G+C 有 2 次修复、0 次伤害，两次修复均来自 `terminalblock` 的负锚；G1C 距离差回放因 D-cal 有限阈值无正修复而选择 `Never Reuse`。这是有限开发结果，不是本轮关系更新与 1-NN 配对比较。
@@ -19,7 +29,7 @@
 - **结论：** `INSUFFICIENT EVIDENCE`。这是当前数据曝光、标签与缓存不足的结论，不是算法失败。
 - **恢复条件：** 事前冻结与拟合、反馈、选参产品隔离的多个新目标产品及登记组；取得相同 DINOv2 特征缓存和具备正负支持的人工属性标签；为典型正例与近边界负例固定可追溯的盲选依据；在查看新目标结果前约定最小实际改善和伤害容忍界。详细事实与拟议协议见 [可行性报告](research_preparation/p1a_relation_vs_nn/RELATION_VS_NN_FEASIBILITY_REPORT.md) 和 [实验方案](research_preparation/p1a_relation_vs_nn/EXPERIMENT_PROPOSAL.md)。
 
-## ABMG M1-W2 更新（2026-12-16）
+## ABMG M1-W2 更新（2026-12-16；R1 重建执行前历史状态，现由上方最新状态取代）
 
 - **M1-W1-R1：** 两个获准产品已完成并 `SEALED_COMPLETE`；使用 protocol-adapted P0，不是严格历史 query-role tape 复现。
 - **已完成分析：** 对旧 R1 B0/B1/B2 封存分数的共用 B0 阈值重分类，以及各自原 R1 阈值日历的聚合参照核对。终封与文件摘要校验通过，旧自有阈值混淆汇总复现通过。这是历史参照后分析，不是新实验。

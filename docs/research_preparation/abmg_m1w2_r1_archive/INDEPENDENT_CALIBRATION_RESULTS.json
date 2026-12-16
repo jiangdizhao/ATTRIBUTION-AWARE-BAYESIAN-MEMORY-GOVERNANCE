@@ -1,0 +1,346 @@
+{
+  "equal_product_macro": {
+    "B-count-fixed": {
+      "AP": 0.9555929961538745,
+      "AUROC": 0.9125490071817108,
+      "BER": 0.1991263811697429,
+      "FN": 55,
+      "FNR": 0.05336282916279565,
+      "FP": 169,
+      "FPR": 0.34488993317669014,
+      "TN": 321,
+      "TP": 970
+    },
+    "B-mask-fixed": {
+      "AP": 0.9624208095246332,
+      "AUROC": 0.9255244431875962,
+      "BER": 0.21070952319896397,
+      "FN": 47,
+      "FNR": 0.04560875127552963,
+      "FP": 184,
+      "FPR": 0.3758102951223983,
+      "TN": 306,
+      "TP": 978
+    },
+    "B-mask-fixed_minus_B-count-fixed_AUROC_equal_product_macro": 0.012975436005885355,
+    "B0": {
+      "AP": 0.9433042324705929,
+      "AUROC": 0.8876181576819788,
+      "BER": 0.2312739958761284,
+      "FN": 98,
+      "FNR": 0.09510310848474696,
+      "FP": 180,
+      "FPR": 0.3674448832675099,
+      "TN": 310,
+      "TP": 927
+    },
+    "B1": {
+      "AP": 0.9624048441299534,
+      "AUROC": 0.9254410131555092,
+      "BER": 0.21572103653019442,
+      "FN": 47,
+      "FNR": 0.04559161729542028,
+      "FP": 189,
+      "FPR": 0.38585045576496857,
+      "TN": 301,
+      "TP": 978
+    }
+  },
+  "experiment_identity": "R2 — NEW_MATCHED_DEVELOPMENT_RUN",
+  "group_unit": {
+    "group_score": "maximum over five views including the unmodified base-score maximum outside corrected Top-32",
+    "group_truth": "any positive view; evaluated only after the global prediction seal",
+    "views_per_group": 5
+  },
+  "privacy_note": "Aggregate-only. No row-level object, event, image, patch, label, feature, or Mask values are included.",
+  "products": {
+    "porcelain_doll": {
+      "arms": {
+        "B-count-fixed": {
+          "AP": 0.9348769671778203,
+          "AUROC": 0.872452787787828,
+          "BER": 0.2157194796022376,
+          "FN": 45,
+          "FNR": 0.08704061895551257,
+          "FP": 83,
+          "FPR": 0.34439834024896265,
+          "TN": 158,
+          "TP": 472,
+          "negative_group_FPR": 0.34439834024896265,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 158,
+            "1": 58,
+            "2": 20,
+            "3": 4,
+            "4": 1,
+            "5": 0
+          },
+          "negative_view_FPR": 0.0946058091286307
+        },
+        "B-mask-fixed": {
+          "AP": 0.9460720394111264,
+          "AUROC": 0.893865823414689,
+          "BER": 0.2338459192436415,
+          "FN": 38,
+          "FNR": 0.0735009671179884,
+          "FP": 95,
+          "FPR": 0.3941908713692946,
+          "TN": 146,
+          "TP": 479,
+          "negative_group_FPR": 0.3941908713692946,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 146,
+            "1": 64,
+            "2": 23,
+            "3": 7,
+            "4": 1,
+            "5": 0
+          },
+          "negative_view_FPR": 0.11203319502074689
+        },
+        "B0": {
+          "AP": 0.9154306377740691,
+          "AUROC": 0.8344021124104112,
+          "BER": 0.26312431278441695,
+          "FN": 79,
+          "FNR": 0.1528046421663443,
+          "FP": 90,
+          "FPR": 0.37344398340248963,
+          "TN": 151,
+          "TP": 438,
+          "negative_group_FPR": 0.37344398340248963,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 151,
+            "1": 68,
+            "2": 16,
+            "3": 2,
+            "4": 4,
+            "5": 0
+          },
+          "negative_view_FPR": 0.1012448132780083
+        },
+        "B1": {
+          "AP": 0.9460142668555453,
+          "AUROC": 0.8938096422867323,
+          "BER": 0.2348130372320361,
+          "FN": 39,
+          "FNR": 0.07543520309477757,
+          "FP": 95,
+          "FPR": 0.3941908713692946,
+          "TN": 146,
+          "TP": 478,
+          "negative_group_FPR": 0.3941908713692946,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 146,
+            "1": 62,
+            "2": 27,
+            "3": 4,
+            "4": 1,
+            "5": 1
+          },
+          "negative_view_FPR": 0.11369294605809128
+        }
+      },
+      "auxiliary_AUROC_differences": {
+        "B-mask-fixed_vs_B1_mask_fixed_minus_B1": 5.618112795668928e-05,
+        "B0_vs_B-count-fixed_count_minus_B0": 0.0380506753774168,
+        "B0_vs_B1_B1_minus_B0": 0.05940752987632114
+      },
+      "negative_groups": 241,
+      "object_groups": 758,
+      "paired_error_changes": {
+        "B-count-fixed_vs_B0": {
+          "FN_repaired": 41,
+          "FP_repaired": 26,
+          "harms": 26,
+          "negative_to_positive_flips": 60,
+          "net_correct_change": 41,
+          "new_FN": 7,
+          "new_FP": 19,
+          "positive_to_negative_flips": 33,
+          "repairs": 67
+        },
+        "B-mask-fixed_vs_B-count-fixed": {
+          "FN_repaired": 13,
+          "FP_repaired": 17,
+          "harms": 35,
+          "negative_to_positive_flips": 42,
+          "net_correct_change": -5,
+          "new_FN": 6,
+          "new_FP": 29,
+          "positive_to_negative_flips": 23,
+          "repairs": 30
+        },
+        "B-mask-fixed_vs_B0": {
+          "FN_repaired": 50,
+          "FP_repaired": 28,
+          "harms": 42,
+          "negative_to_positive_flips": 83,
+          "net_correct_change": 36,
+          "new_FN": 9,
+          "new_FP": 33,
+          "positive_to_negative_flips": 37,
+          "repairs": 78
+        },
+        "B1_vs_B0": {
+          "FN_repaired": 49,
+          "FP_repaired": 27,
+          "harms": 41,
+          "negative_to_positive_flips": 81,
+          "net_correct_change": 35,
+          "new_FN": 9,
+          "new_FP": 32,
+          "positive_to_negative_flips": 36,
+          "repairs": 76
+        }
+      },
+      "positive_groups": 517
+    },
+    "sim_card_set": {
+      "arms": {
+        "B-count-fixed": {
+          "AP": 0.9763090251299287,
+          "AUROC": 0.9526452265755937,
+          "BER": 0.18253328273724823,
+          "FN": 10,
+          "FNR": 0.01968503937007874,
+          "FP": 86,
+          "FPR": 0.3453815261044177,
+          "TN": 163,
+          "TP": 498,
+          "negative_group_FPR": 0.3453815261044177,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 163,
+            "1": 59,
+            "2": 15,
+            "3": 8,
+            "4": 1,
+            "5": 3
+          },
+          "negative_view_FPR": 0.10602409638554217
+        },
+        "B-mask-fixed": {
+          "AP": 0.9787695796381399,
+          "AUROC": 0.9571830629605034,
+          "BER": 0.18757312715428645,
+          "FN": 9,
+          "FNR": 0.017716535433070866,
+          "FP": 89,
+          "FPR": 0.357429718875502,
+          "TN": 160,
+          "TP": 499,
+          "negative_group_FPR": 0.357429718875502,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 160,
+            "1": 59,
+            "2": 15,
+            "3": 11,
+            "4": 1,
+            "5": 3
+          },
+          "negative_view_FPR": 0.11325301204819277
+        },
+        "B0": {
+          "AP": 0.9711778271671168,
+          "AUROC": 0.9408342029535466,
+          "BER": 0.19942367896783986,
+          "FN": 19,
+          "FNR": 0.03740157480314961,
+          "FP": 90,
+          "FPR": 0.3614457831325301,
+          "TN": 159,
+          "TP": 489,
+          "negative_group_FPR": 0.3614457831325301,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 159,
+            "1": 65,
+            "2": 14,
+            "3": 7,
+            "4": 1,
+            "5": 3
+          },
+          "negative_view_FPR": 0.10682730923694779
+        },
+        "B1": {
+          "AP": 0.9787954214043615,
+          "AUROC": 0.9570723840242861,
+          "BER": 0.19662903582835278,
+          "FN": 8,
+          "FNR": 0.015748031496062992,
+          "FP": 94,
+          "FPR": 0.37751004016064255,
+          "TN": 155,
+          "TP": 500,
+          "negative_group_FPR": 0.37751004016064255,
+          "negative_group_views_over_threshold_0_to_5": {
+            "0": 155,
+            "1": 62,
+            "2": 20,
+            "3": 8,
+            "4": 1,
+            "5": 3
+          },
+          "negative_view_FPR": 0.11646586345381527
+        }
+      },
+      "auxiliary_AUROC_differences": {
+        "B-mask-fixed_vs_B1_mask_fixed_minus_B1": 0.00011067893621730107,
+        "B0_vs_B-count-fixed_count_minus_B0": 0.011811023622047112,
+        "B0_vs_B1_B1_minus_B0": 0.016238181070739488
+      },
+      "negative_groups": 249,
+      "object_groups": 757,
+      "paired_error_changes": {
+        "B-count-fixed_vs_B0": {
+          "FN_repaired": 9,
+          "FP_repaired": 20,
+          "harms": 16,
+          "negative_to_positive_flips": 25,
+          "net_correct_change": 13,
+          "new_FN": 0,
+          "new_FP": 16,
+          "positive_to_negative_flips": 20,
+          "repairs": 29
+        },
+        "B-mask-fixed_vs_B-count-fixed": {
+          "FN_repaired": 3,
+          "FP_repaired": 13,
+          "harms": 18,
+          "negative_to_positive_flips": 19,
+          "net_correct_change": -2,
+          "new_FN": 2,
+          "new_FP": 16,
+          "positive_to_negative_flips": 15,
+          "repairs": 16
+        },
+        "B-mask-fixed_vs_B0": {
+          "FN_repaired": 10,
+          "FP_repaired": 17,
+          "harms": 16,
+          "negative_to_positive_flips": 26,
+          "net_correct_change": 11,
+          "new_FN": 0,
+          "new_FP": 16,
+          "positive_to_negative_flips": 17,
+          "repairs": 27
+        },
+        "B1_vs_B0": {
+          "FN_repaired": 11,
+          "FP_repaired": 15,
+          "harms": 19,
+          "negative_to_positive_flips": 30,
+          "net_correct_change": 7,
+          "new_FN": 0,
+          "new_FP": 19,
+          "positive_to_negative_flips": 15,
+          "repairs": 26
+        }
+      },
+      "positive_groups": 508
+    }
+  },
+  "run_id": "20261216_01",
+  "schema": "abmg.m1w2_r1.independent_calibration_results.v1",
+  "status": "SEALED_COMPLETE",
+  "threshold_contract": "Per-arm C64 0.90 higher quantile at frozen R1 trigger positions, with the original +/-0.01 per-trigger step cap."
+}

@@ -1,0 +1,346 @@
+{
+  "combined_across_two_products": {
+    "C1_update_counters_all_feedbacks": {
+      "B-count-fixed": {
+        "cross_sign_replaced_total": 0,
+        "inserted_total": 2048,
+        "merged_total": 41,
+        "replaced_total": 747,
+        "skipped_total": 2042
+      },
+      "B-mask-fixed": {
+        "cross_sign_replaced_total": 0,
+        "inserted_total": 2048,
+        "merged_total": 41,
+        "replaced_total": 730,
+        "skipped_total": 2059
+      },
+      "B0": {
+        "cross_sign_replaced_total": 0,
+        "inserted_total": 2048,
+        "merged_total": 33,
+        "replaced_total": 1707,
+        "skipped_total": 3444
+      },
+      "B1": {
+        "cross_sign_replaced_total": 0,
+        "inserted_total": 2048,
+        "merged_total": 41,
+        "replaced_total": 695,
+        "skipped_total": 2094
+      }
+    },
+    "final_C1_negative_anchor_count": {
+      "B-count-fixed": 1630,
+      "B-mask-fixed": 1647,
+      "B0": 967,
+      "B1": 1672
+    },
+    "final_C1_positive_anchor_count": {
+      "B-count-fixed": 418,
+      "B-mask-fixed": 401,
+      "B0": 1081,
+      "B1": 376
+    }
+  },
+  "experiment_identity": "R2 — NEW_MATCHED_DEVELOPMENT_RUN",
+  "interpretation_boundary": "Equal count is defined before the minimum-strength gate. B-count-fixed and B-mask-fixed reuse the same beta(E) table but can have different coefficient sums, gate pass counts, selected locations, C1 competition, and total update mass. Aggregate counters do not identify a pure geometry-only intervention.",
+  "positive_defect_candidate_strength_summaries_include_all_queried_positive_feedbacks": true,
+  "privacy_note": "Aggregate-only; no event/group IDs, per-event labels, Mask arrays, patch IDs, feature vectors, or raw candidate rows.",
+  "products": {
+    "porcelain_doll": {
+      "c1_update_counters_all_feedbacks": {
+        "B-count-fixed": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 10,
+          "replaced_total": 344,
+          "same_sign_merge_total": 10,
+          "same_sign_replaced_total": 344,
+          "skipped_total": 1274
+        },
+        "B-mask-fixed": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 10,
+          "replaced_total": 337,
+          "same_sign_merge_total": 10,
+          "same_sign_replaced_total": 337,
+          "skipped_total": 1281
+        },
+        "B0": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 11,
+          "replaced_total": 835,
+          "same_sign_merge_total": 11,
+          "same_sign_replaced_total": 835,
+          "skipped_total": 1746
+        },
+        "B1": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 10,
+          "replaced_total": 322,
+          "same_sign_merge_total": 10,
+          "same_sign_replaced_total": 322,
+          "skipped_total": 1296
+        }
+      },
+      "candidate_sets": {
+        "E_count_per_defect": 32,
+        "H_definition": "the first |M| candidates from E by uncorrected C0 rank; ties preserve native order",
+        "M_H_different_after_native_strength_gate_events": 28,
+        "M_H_different_before_strength_gate_events": 28,
+        "M_count_histogram": {
+          "1": 1,
+          "2": 2,
+          "3": 6,
+          "4": 11,
+          "5": 4,
+          "6": 3,
+          "7": 3,
+          "9": 2,
+          "11": 4
+        },
+        "M_definition": "M={p in E: coverage(p)>0}",
+        "main_arm_native_action_count_diff_events": 7,
+        "mean_M_and_H_count": 5.2222,
+        "mean_M_intersection_H": 3.6944,
+        "mean_candidates_removed_from_E": 26.7778,
+        "mean_jaccard_M_H": 0.556,
+        "median_jaccard_M_H": 0.5777777777777777,
+        "pre_gate_differences_eliminated_by_strength_gate": 0
+      },
+      "candidate_strength_by_arm": {
+        "B-count-fixed": {
+          "events_with_zero_gate_pass": 0,
+          "events_with_zero_insert_merge_replace": 0,
+          "minimum_gate_pass_count": 185,
+          "positive_defect_events": 36,
+          "pre_minimum_gate_candidates": 188,
+          "sum_abs_beta_before_minimum_gate": 6.473826
+        },
+        "B-mask-fixed": {
+          "events_with_zero_gate_pass": 0,
+          "events_with_zero_insert_merge_replace": 0,
+          "minimum_gate_pass_count": 176,
+          "positive_defect_events": 36,
+          "pre_minimum_gate_candidates": 188,
+          "sum_abs_beta_before_minimum_gate": 6.097249
+        },
+        "B0": {
+          "events_with_zero_gate_pass": 0,
+          "events_with_zero_insert_merge_replace": 2,
+          "minimum_gate_pass_count": 828,
+          "positive_defect_events": 36,
+          "pre_minimum_gate_candidates": 1152,
+          "sum_abs_beta_before_minimum_gate": 33.103206
+        },
+        "B1": {
+          "events_with_zero_gate_pass": 0,
+          "events_with_zero_insert_merge_replace": 0,
+          "minimum_gate_pass_count": 157,
+          "positive_defect_events": 36,
+          "pre_minimum_gate_candidates": 188,
+          "sum_abs_beta_before_minimum_gate": 5.788961
+        }
+      },
+      "fallback_events": 0,
+      "final_C1_anchor_counts": {
+        "negative": {
+          "B-count-fixed": 866,
+          "B-mask-fixed": 875,
+          "B0": 514,
+          "B1": 885
+        },
+        "positive": {
+          "B-count-fixed": 158,
+          "B-mask-fixed": 149,
+          "B0": 510,
+          "B1": 139
+        },
+        "total": {
+          "B-count-fixed": 1024,
+          "B-mask-fixed": 1024,
+          "B0": 1024,
+          "B1": 1024
+        }
+      },
+      "first_candidate_divergence_group_index": 10,
+      "first_capacity_group_index_by_arm": {
+        "B-count-fixed": 594,
+        "B-mask-fixed": 595,
+        "B0": 404,
+        "B1": 608
+      },
+      "future_tail_start_group_index": 11,
+      "future_tail_view_comparison": {
+        "object_groups_with_any_score_difference": 747,
+        "object_groups_with_common_threshold_view_disagreement": 86,
+        "per_view_common_threshold_prediction_disagreements": 95,
+        "per_view_independent_calibration_prediction_disagreements": 268,
+        "scores_differing_by_more_than_1e-8": 3702,
+        "view_pairs": 3735
+      },
+      "invalid_masks": 0,
+      "missing_masks": 0,
+      "normal_feedbacks": 77,
+      "queried_defect_masks": 36,
+      "query_feedbacks": 113,
+      "type_fields_read": 0,
+      "valid_masks": 36
+    },
+    "sim_card_set": {
+      "c1_update_counters_all_feedbacks": {
+        "B-count-fixed": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 31,
+          "replaced_total": 403,
+          "same_sign_merge_total": 31,
+          "same_sign_replaced_total": 403,
+          "skipped_total": 768
+        },
+        "B-mask-fixed": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 31,
+          "replaced_total": 393,
+          "same_sign_merge_total": 31,
+          "same_sign_replaced_total": 393,
+          "skipped_total": 778
+        },
+        "B0": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 22,
+          "replaced_total": 872,
+          "same_sign_merge_total": 22,
+          "same_sign_replaced_total": 872,
+          "skipped_total": 1698
+        },
+        "B1": {
+          "cross_sign_replaced_total": 0,
+          "inserted_total": 1024,
+          "merged_total": 31,
+          "replaced_total": 373,
+          "same_sign_merge_total": 31,
+          "same_sign_replaced_total": 373,
+          "skipped_total": 798
+        }
+      },
+      "candidate_sets": {
+        "E_count_per_defect": 32,
+        "H_definition": "the first |M| candidates from E by uncorrected C0 rank; ties preserve native order",
+        "M_H_different_after_native_strength_gate_events": 43,
+        "M_H_different_before_strength_gate_events": 43,
+        "M_count_histogram": {
+          "0": 1,
+          "3": 6,
+          "4": 7,
+          "5": 10,
+          "6": 5,
+          "7": 4,
+          "8": 7,
+          "9": 1,
+          "10": 6,
+          "11": 4,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "17": 2
+        },
+        "M_definition": "M={p in E: coverage(p)>0}",
+        "main_arm_native_action_count_diff_events": 11,
+        "mean_M_and_H_count": 7.1786,
+        "mean_M_intersection_H": 5.9464,
+        "mean_candidates_removed_from_E": 24.8214,
+        "mean_jaccard_M_H": 0.6958,
+        "median_jaccard_M_H": 0.7321428571428572,
+        "pre_gate_differences_eliminated_by_strength_gate": 0
+      },
+      "candidate_strength_by_arm": {
+        "B-count-fixed": {
+          "events_with_zero_gate_pass": 1,
+          "events_with_zero_insert_merge_replace": 4,
+          "minimum_gate_pass_count": 390,
+          "positive_defect_events": 56,
+          "pre_minimum_gate_candidates": 402,
+          "sum_abs_beta_before_minimum_gate": 16.052156
+        },
+        "B-mask-fixed": {
+          "events_with_zero_gate_pass": 1,
+          "events_with_zero_insert_merge_replace": 4,
+          "minimum_gate_pass_count": 376,
+          "positive_defect_events": 56,
+          "pre_minimum_gate_candidates": 402,
+          "sum_abs_beta_before_minimum_gate": 15.760708
+        },
+        "B0": {
+          "events_with_zero_gate_pass": 0,
+          "events_with_zero_insert_merge_replace": 12,
+          "minimum_gate_pass_count": 1257,
+          "positive_defect_events": 56,
+          "pre_minimum_gate_candidates": 1792,
+          "sum_abs_beta_before_minimum_gate": 54.180863
+        },
+        "B1": {
+          "events_with_zero_gate_pass": 1,
+          "events_with_zero_insert_merge_replace": 3,
+          "minimum_gate_pass_count": 353,
+          "positive_defect_events": 56,
+          "pre_minimum_gate_candidates": 402,
+          "sum_abs_beta_before_minimum_gate": 14.631958
+        }
+      },
+      "fallback_events": 0,
+      "final_C1_anchor_counts": {
+        "negative": {
+          "B-count-fixed": 764,
+          "B-mask-fixed": 772,
+          "B0": 453,
+          "B1": 787
+        },
+        "positive": {
+          "B-count-fixed": 260,
+          "B-mask-fixed": 252,
+          "B0": 571,
+          "B1": 237
+        },
+        "total": {
+          "B-count-fixed": 1024,
+          "B-mask-fixed": 1024,
+          "B0": 1024,
+          "B1": 1024
+        }
+      },
+      "first_candidate_divergence_group_index": 24,
+      "first_capacity_group_index_by_arm": {
+        "B-count-fixed": 493,
+        "B-mask-fixed": 493,
+        "B0": 293,
+        "B1": 529
+      },
+      "future_tail_start_group_index": 25,
+      "future_tail_view_comparison": {
+        "object_groups_with_any_score_difference": 732,
+        "object_groups_with_common_threshold_view_disagreement": 58,
+        "per_view_common_threshold_prediction_disagreements": 64,
+        "per_view_independent_calibration_prediction_disagreements": 139,
+        "scores_differing_by_more_than_1e-8": 3603,
+        "view_pairs": 3660
+      },
+      "invalid_masks": 0,
+      "missing_masks": 0,
+      "normal_feedbacks": 57,
+      "queried_defect_masks": 56,
+      "query_feedbacks": 113,
+      "type_fields_read": 0,
+      "valid_masks": 56
+    }
+  },
+  "run_id": "20261216_01",
+  "schema": "abmg.m1w2_r1.write_mechanism_summary.v1",
+  "status": "SEALED_COMPLETE"
+}
