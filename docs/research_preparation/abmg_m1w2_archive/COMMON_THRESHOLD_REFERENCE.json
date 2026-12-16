@@ -1,0 +1,405 @@
+{
+  "analysis": "Existing sealed B0/B1/B2 reference reclassification under the recorded B0 per-group threshold schedule",
+  "scope": "Reference-only diagnostic; not the B-mask-fixed vs B-count-fixed primary comparison.",
+  "products": [
+    {
+      "product": "porcelain_doll",
+      "seal_status": "SEALED_COMPLETE",
+      "groups": 758,
+      "common_threshold_source": "B0 recorded group_threshold at the same pre-group position",
+      "branches": {
+        "B0": {
+          "AUROC_existing_score_metric": 0.8305336404568329,
+          "AP_existing_score_metric": 0.9139732346345488,
+          "common_B0_schedule": {
+            "TP": 439,
+            "TN": 153,
+            "FP": 88,
+            "FN": 78,
+            "FNR": 0.15087040618955513,
+            "FPR": 0.3651452282157676,
+            "BER": 0.25800781720266136
+          },
+          "own_R1_confusion": {
+            "TP": 439,
+            "TN": 153,
+            "FP": 88,
+            "FN": 78,
+            "FNR": 0.15087040618955513,
+            "FPR": 0.3651452282157676,
+            "BER": 0.25800781720266136
+          },
+          "own_R1_schedule_integrity_check": "PASS"
+        },
+        "B1": {
+          "AUROC_existing_score_metric": 0.8924131399632416,
+          "AP_existing_score_metric": 0.9452974250917334,
+          "common_B0_schedule": {
+            "TP": 378,
+            "TN": 218,
+            "FP": 23,
+            "FN": 139,
+            "FNR": 0.2688588007736944,
+            "FPR": 0.0954356846473029,
+            "BER": 0.18214724271049865
+          },
+          "own_R1_confusion": {
+            "TP": 480,
+            "TN": 148,
+            "FP": 93,
+            "FN": 37,
+            "FNR": 0.07156673114119923,
+            "FPR": 0.38589211618257263,
+            "BER": 0.22872942366188592
+          },
+          "own_R1_schedule_integrity_check": "PASS",
+          "repairs_vs_B0_common": 65,
+          "harms_vs_B0_common": 61,
+          "net_error_change_vs_B0_common": -4
+        },
+        "B2": {
+          "AUROC_existing_score_metric": 0.8924131399632416,
+          "AP_existing_score_metric": 0.9452974250917334,
+          "common_B0_schedule": {
+            "TP": 378,
+            "TN": 218,
+            "FP": 23,
+            "FN": 139,
+            "FNR": 0.2688588007736944,
+            "FPR": 0.0954356846473029,
+            "BER": 0.18214724271049865
+          },
+          "own_R1_confusion": {
+            "TP": 480,
+            "TN": 148,
+            "FP": 93,
+            "FN": 37,
+            "FNR": 0.07156673114119923,
+            "FPR": 0.38589211618257263,
+            "BER": 0.22872942366188592
+          },
+          "own_R1_schedule_integrity_check": "PASS",
+          "repairs_vs_B0_common": 65,
+          "harms_vs_B0_common": 61,
+          "net_error_change_vs_B0_common": -4
+        }
+      },
+      "all_negative_group_view_diagnostic": {
+        "common_B0_schedule": {
+          "B0": {
+            "all_negative_groups": 241,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 153,
+              "1": 66,
+              "2": 14,
+              "3": 6,
+              "4": 2,
+              "5": 0
+            },
+            "false_positive_views": 120,
+            "mean_view_false_positive_rate": 0.0995850622406639,
+            "group_false_positive_rate": 0.3651452282157676
+          },
+          "B1": {
+            "all_negative_groups": 241,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 218,
+              "1": 19,
+              "2": 3,
+              "3": 1,
+              "4": 0,
+              "5": 0
+            },
+            "false_positive_views": 28,
+            "mean_view_false_positive_rate": 0.023236514522821577,
+            "group_false_positive_rate": 0.0954356846473029
+          },
+          "B2": {
+            "all_negative_groups": 241,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 218,
+              "1": 19,
+              "2": 3,
+              "3": 1,
+              "4": 0,
+              "5": 0
+            },
+            "false_positive_views": 28,
+            "mean_view_false_positive_rate": 0.023236514522821577,
+            "group_false_positive_rate": 0.0954356846473029
+          }
+        },
+        "each_branch_own_R1_schedule": {
+          "B0": {
+            "all_negative_groups": 241,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 153,
+              "1": 66,
+              "2": 14,
+              "3": 6,
+              "4": 2,
+              "5": 0
+            },
+            "false_positive_views": 120,
+            "mean_view_false_positive_rate": 0.0995850622406639,
+            "group_false_positive_rate": 0.3651452282157676
+          },
+          "B1": {
+            "all_negative_groups": 241,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 148,
+              "1": 67,
+              "2": 20,
+              "3": 3,
+              "4": 3,
+              "5": 0
+            },
+            "false_positive_views": 128,
+            "mean_view_false_positive_rate": 0.10622406639004149,
+            "group_false_positive_rate": 0.38589211618257263
+          },
+          "B2": {
+            "all_negative_groups": 241,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 148,
+              "1": 67,
+              "2": 20,
+              "3": 3,
+              "4": 3,
+              "5": 0
+            },
+            "false_positive_views": 128,
+            "mean_view_false_positive_rate": 0.10622406639004149,
+            "group_false_positive_rate": 0.38589211618257263
+          }
+        }
+      }
+    },
+    {
+      "product": "sim_card_set",
+      "seal_status": "SEALED_COMPLETE",
+      "groups": 757,
+      "common_threshold_source": "B0 recorded group_threshold at the same pre-group position",
+      "branches": {
+        "B0": {
+          "AUROC_existing_score_metric": 0.9405337886980996,
+          "AP_existing_score_metric": 0.9710698241224864,
+          "common_B0_schedule": {
+            "TP": 488,
+            "TN": 158,
+            "FP": 91,
+            "FN": 20,
+            "FNR": 0.03937007874015748,
+            "FPR": 0.3654618473895582,
+            "BER": 0.20241596306485785
+          },
+          "own_R1_confusion": {
+            "TP": 488,
+            "TN": 158,
+            "FP": 91,
+            "FN": 20,
+            "FNR": 0.03937007874015748,
+            "FPR": 0.3654618473895582,
+            "BER": 0.20241596306485785
+          },
+          "own_R1_schedule_integrity_check": "PASS"
+        },
+        "B1": {
+          "AUROC_existing_score_metric": 0.9569379881731651,
+          "AP_existing_score_metric": 0.9787303588390089,
+          "common_B0_schedule": {
+            "TP": 460,
+            "TN": 216,
+            "FP": 33,
+            "FN": 48,
+            "FNR": 0.09448818897637795,
+            "FPR": 0.13253012048192772,
+            "BER": 0.11350915472915284
+          },
+          "own_R1_confusion": {
+            "TP": 500,
+            "TN": 155,
+            "FP": 94,
+            "FN": 8,
+            "FNR": 0.015748031496062992,
+            "FPR": 0.37751004016064255,
+            "BER": 0.19662903582835278
+          },
+          "own_R1_schedule_integrity_check": "PASS",
+          "repairs_vs_B0_common": 58,
+          "harms_vs_B0_common": 28,
+          "net_error_change_vs_B0_common": -30
+        },
+        "B2": {
+          "AUROC_existing_score_metric": 0.9569379881731651,
+          "AP_existing_score_metric": 0.9787303588390089,
+          "common_B0_schedule": {
+            "TP": 460,
+            "TN": 216,
+            "FP": 33,
+            "FN": 48,
+            "FNR": 0.09448818897637795,
+            "FPR": 0.13253012048192772,
+            "BER": 0.11350915472915284
+          },
+          "own_R1_confusion": {
+            "TP": 500,
+            "TN": 155,
+            "FP": 94,
+            "FN": 8,
+            "FNR": 0.015748031496062992,
+            "FPR": 0.37751004016064255,
+            "BER": 0.19662903582835278
+          },
+          "own_R1_schedule_integrity_check": "PASS",
+          "repairs_vs_B0_common": 58,
+          "harms_vs_B0_common": 28,
+          "net_error_change_vs_B0_common": -30
+        }
+      },
+      "all_negative_group_view_diagnostic": {
+        "common_B0_schedule": {
+          "B0": {
+            "all_negative_groups": 249,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 158,
+              "1": 66,
+              "2": 14,
+              "3": 7,
+              "4": 1,
+              "5": 3
+            },
+            "false_positive_views": 134,
+            "mean_view_false_positive_rate": 0.10763052208835341,
+            "group_false_positive_rate": 0.3654618473895582
+          },
+          "B1": {
+            "all_negative_groups": 249,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 216,
+              "1": 23,
+              "2": 6,
+              "3": 1,
+              "4": 2,
+              "5": 1
+            },
+            "false_positive_views": 51,
+            "mean_view_false_positive_rate": 0.04096385542168675,
+            "group_false_positive_rate": 0.13253012048192772
+          },
+          "B2": {
+            "all_negative_groups": 249,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 216,
+              "1": 23,
+              "2": 6,
+              "3": 1,
+              "4": 2,
+              "5": 1
+            },
+            "false_positive_views": 51,
+            "mean_view_false_positive_rate": 0.04096385542168675,
+            "group_false_positive_rate": 0.13253012048192772
+          }
+        },
+        "each_branch_own_R1_schedule": {
+          "B0": {
+            "all_negative_groups": 249,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 158,
+              "1": 66,
+              "2": 14,
+              "3": 7,
+              "4": 1,
+              "5": 3
+            },
+            "false_positive_views": 134,
+            "mean_view_false_positive_rate": 0.10763052208835341,
+            "group_false_positive_rate": 0.3654618473895582
+          },
+          "B1": {
+            "all_negative_groups": 249,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 155,
+              "1": 62,
+              "2": 20,
+              "3": 8,
+              "4": 1,
+              "5": 3
+            },
+            "false_positive_views": 145,
+            "mean_view_false_positive_rate": 0.11646586345381527,
+            "group_false_positive_rate": 0.37751004016064255
+          },
+          "B2": {
+            "all_negative_groups": 249,
+            "views_over_threshold_histogram_0_to_5": {
+              "0": 155,
+              "1": 62,
+              "2": 20,
+              "3": 8,
+              "4": 1,
+              "5": 3
+            },
+            "false_positive_views": 145,
+            "mean_view_false_positive_rate": 0.11646586345381527,
+            "group_false_positive_rate": 0.37751004016064255
+          }
+        }
+      }
+    }
+  ],
+  "product_equal_macro_descriptive": {
+    "B0": {
+      "AUROC_existing_score_metric": 0.8855337145774662,
+      "AP_existing_score_metric": 0.9425215293785176,
+      "common_B0_schedule": {
+        "BER": 0.2302118901337596,
+        "FNR": 0.09512024246485631,
+        "FPR": 0.3653035378026629
+      },
+      "own_R1_schedule": {
+        "BER": 0.2302118901337596,
+        "FNR": 0.09512024246485631,
+        "FPR": 0.3653035378026629
+      }
+    },
+    "B1": {
+      "AUROC_existing_score_metric": 0.9246755640682034,
+      "AP_existing_score_metric": 0.9620138919653711,
+      "common_B0_schedule": {
+        "BER": 0.14782819871982575,
+        "FNR": 0.18167349487503617,
+        "FPR": 0.11398290256461531
+      },
+      "own_R1_schedule": {
+        "BER": 0.21267922974511935,
+        "FNR": 0.04365738131863111,
+        "FPR": 0.3817010781716076
+      }
+    },
+    "B2": {
+      "AUROC_existing_score_metric": 0.9246755640682034,
+      "AP_existing_score_metric": 0.9620138919653711,
+      "common_B0_schedule": {
+        "BER": 0.14782819871982575,
+        "FNR": 0.18167349487503617,
+        "FPR": 0.11398290256461531
+      },
+      "own_R1_schedule": {
+        "BER": 0.21267922974511935,
+        "FNR": 0.04365738131863111,
+        "FPR": 0.3817010781716076
+      }
+    }
+  },
+  "interpretation_limits": [
+    "AUROC/AP are copied from the existing sealed aggregate because thresholds do not alter continuous scores.",
+    "Group labels were consumed only after final-seal verification and are not written to this output.",
+    "View-level false positives are summarized only for all-negative groups; no view-level truth is inferred in mixed-positive groups.",
+    "This does not estimate the spatial-position increment or establish arm equivalence."
+  ],
+  "cpu_threads_cap": 2,
+  "gpu_seconds": 0,
+  "elapsed_seconds": 0.261
+}

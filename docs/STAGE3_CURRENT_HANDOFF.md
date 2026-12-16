@@ -7,6 +7,15 @@
 - **结论：** `INSUFFICIENT EVIDENCE`。这是当前数据曝光、标签与缓存不足的结论，不是算法失败。
 - **恢复条件：** 事前冻结与拟合、反馈、选参产品隔离的多个新目标产品及登记组；取得相同 DINOv2 特征缓存和具备正负支持的人工属性标签；为典型正例与近边界负例固定可追溯的盲选依据；在查看新目标结果前约定最小实际改善和伤害容忍界。详细事实与拟议协议见 [可行性报告](research_preparation/p1a_relation_vs_nn/RELATION_VS_NN_FEASIBILITY_REPORT.md) 和 [实验方案](research_preparation/p1a_relation_vs_nn/EXPERIMENT_PROPOSAL.md)。
 
+## ABMG M1-W2 更新（2026-12-16）
+
+- **M1-W1-R1：** 两个获准产品已完成并 `SEALED_COMPLETE`；使用 protocol-adapted P0，不是严格历史 query-role tape 复现。
+- **已完成分析：** 对旧 R1 B0/B1/B2 封存分数的共用 B0 阈值重分类，以及各自原 R1 阈值日历的聚合参照核对。终封与文件摘要校验通过，旧自有阈值混淆汇总复现通过。这是历史参照后分析，不是新实验。
+- **M1-W2 主比较：** B-mask-fixed vs B-count-fixed 尚未执行；现有缓存不能恢复两臂同事件候选映射、可重建的 C0/C1 状态和所需分数。因此主比较目前 **NOT_ESTIMABLE**，特别是不能用 B0 vs B1 历史表替代。
+- **科学判定：** **INSUFFICIENT EVIDENCE**。现有 B0/B1 仅用于解释历史评分/阈值取舍，不能据此支持或排除空间位置增量，也不构成等效证据。
+- **状态边界：** C0 normal memory 是候选基准及共同正常更新轨迹；C1 signed correction bank 独立保存正负校正写入。两者不合并解释。恢复主比较至少需要逐候选分数/顺序/特征、已查询 Mask 对候选的覆盖、可重建的 C0 初态和正常更新输入、C1 初态及原 β(E)/写入参数；独立校准还需新臂在原触发点的 C64 输入。不得重新编码特征、解封数据或扩大访问范围。
+- **归档：** [M1-W2 归档索引](research_preparation/abmg_m1w2_archive/README.md)、[完整报告](research_preparation/abmg_m1w2_archive/M1W2_MASK_VS_COUNT_REPORT.md)及[重放要求](research_preparation/abmg_m1w2_archive/REPLAY_REQUIREMENTS.md)。底层逐行运行资料仍为 local-only。
+
 ## 最新研究状态（2026-12-06）
 
 **当前有效战略计划：** [Last Paper 四个月计划 v1.2](Last_Paper_Four_Month_Research_Execution_Plan_2026-11_to_2027-02_v1_2.md)。Direction A 与 ABMG 是并行研究路线，各自遵循已批准的范围和数据权限。
