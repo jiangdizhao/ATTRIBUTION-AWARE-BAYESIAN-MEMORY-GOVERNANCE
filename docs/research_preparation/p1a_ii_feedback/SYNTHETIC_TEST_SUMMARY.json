@@ -1,0 +1,36 @@
+{
+  "schema": "a_ii_0.safe_synthetic_summary.v1",
+  "overall_status": "INSUFFICIENT_VERIFICATION",
+  "scope": "procedural_synthetic_software_and_feature_integration_only",
+  "contract_sha256": "0f99c9abdb80b6ea8a6067d63af137fdc6765a203a85f59269092b7771aed592",
+  "contract_notation_issue": true,
+  "synthetic_images": 16,
+  "pair_events": 8,
+  "development_feedback_candidates": 6,
+  "held_out_pairs": 2,
+  "algebra_regression_tests_passed": 16,
+  "algebra_regression_tests_total": 16,
+  "accepted_synthetic_feedback_events": 4,
+  "accepted_q_counts": {
+    "positive": 2,
+    "negative": 1,
+    "tie": 1
+  },
+  "skipped_synthetic_feedback_events": 2,
+  "held_out_directional_pairs_correct": 0,
+  "held_out_directional_pairs_total": 2,
+  "frozen_backbone": "DINOv2 ViT-L/14 Reg4",
+  "feature_shape_per_image": [
+    1024,
+    1024
+  ],
+  "patch_grid": [
+    32,
+    32
+  ],
+  "fresh_process_prediction_max_abs_difference": 0.0,
+  "postrun_summary_aggregation_recovered_without_model_replay": true,
+  "windows_tk_render_and_interaction": "PASS",
+  "real_images_or_real_labels_accessed": false,
+  "scientific_transfer_claim_supported": false
+}
