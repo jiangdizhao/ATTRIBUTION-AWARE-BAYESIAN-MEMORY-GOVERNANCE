@@ -1,0 +1,54 @@
+{
+  "products": {
+    "porcelain_doll": {
+      "alpha": 0.1,
+      "cap_refresh_frequency": {
+        "B-cap": 3,
+        "B-mask-fixed": 3
+      },
+      "final_thresholds": {
+        "B-cap": 0.40604403614997864,
+        "B-mask-fixed": 0.3733981251716614
+      },
+      "initial_thresholds": {
+        "B-cap": 0.46256911754608154,
+        "B-mask-fixed": 0.46256911754608154
+      },
+      "k_rank": 158,
+      "mean_calibration_normal_exceedance_rate": {
+        "B-cap": 0.09240774349667272,
+        "B-mask-fixed": 0.09200443637830208
+      },
+      "normal_objects": 174,
+      "refresh_count": 113,
+      "scoring_states": 114
+    },
+    "sim_card_set": {
+      "alpha": 0.1,
+      "cap_refresh_frequency": {
+        "B-cap": 4,
+        "B-mask-fixed": 4
+      },
+      "final_thresholds": {
+        "B-cap": 0.45523709058761597,
+        "B-mask-fixed": 0.4350542426109314
+      },
+      "initial_thresholds": {
+        "B-cap": 0.5294076204299927,
+        "B-mask-fixed": 0.5294076204299927
+      },
+      "k_rank": 164,
+      "mean_calibration_normal_exceedance_rate": {
+        "B-cap": 0.09180149960536702,
+        "B-mask-fixed": 0.09180149960536702
+      },
+      "normal_objects": 181,
+      "refresh_count": 111,
+      "scoring_states": 112
+    }
+  },
+  "schema": "abmg.m1w4_r2.safe_threshold_trajectory.v1",
+  "status": "SEALED_BEFORE_TEST_SCORES",
+  "test_prediction_score_sources_read": false,
+  "test_truth_read": false
+}

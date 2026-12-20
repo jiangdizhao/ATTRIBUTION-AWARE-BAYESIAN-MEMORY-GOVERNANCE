@@ -1,0 +1,25 @@
+{
+  "direct_checkpoint_files_verified": 36,
+  "mask_fields_decoded": 0,
+  "products": {
+    "porcelain_doll": {
+      "required_states": 114,
+      "trigger_count": 113,
+      "verified_bcap_direct_checkpoints": 9,
+      "verified_events": 113,
+      "verified_r2_direct_checkpoints": 9
+    },
+    "sim_card_set": {
+      "required_states": 112,
+      "trigger_count": 111,
+      "verified_bcap_direct_checkpoints": 9,
+      "verified_events": 113,
+      "verified_r2_direct_checkpoints": 9
+    }
+  },
+  "schema": "abmg.m1w4_r2.state_coverage.v1",
+  "status": "PASS",
+  "test_predictions_read": false,
+  "test_truth_read": false,
+  "type_fields_decoded": 0
+}

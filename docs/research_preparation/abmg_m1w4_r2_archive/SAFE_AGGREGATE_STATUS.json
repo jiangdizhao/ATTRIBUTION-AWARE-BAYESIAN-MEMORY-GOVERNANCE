@@ -1,0 +1,54 @@
+{
+  "actual_fpr_constraint_met": false,
+  "aggregate_sha256": "e9f6af63a78dd84c4d78e6bd86b7585d91ec406c76f22030ad8237aa87e715e1",
+  "calibration": {
+    "predictions_sealed_before_truth": true,
+    "scoring_states": 226,
+    "status": "COMPLETE",
+    "test_objects_predicted": 1515,
+    "threshold_rows": 226
+  },
+  "group_mapping_exact": true,
+  "limits": [
+    "Physical serial uniqueness is not independently verified.",
+    "Cross-role pixel/near-duplicate risk remains unverified despite zero observed exact-hash conflicts.",
+    "This is a development-stream result, not unexposed external confirmation.",
+    "No strict deployment FPR guarantee is established."
+  ],
+  "m1w4_r1_result_preserved": "NOT_EVALUABLE",
+  "official_sample_key_confirmed": true,
+  "primary_endpoint": {
+    "bootstrap_valid_replicates": 2000,
+    "ci95_percentile": [
+      0.04806960490377412,
+      0.08682292939516154
+    ],
+    "delta_FNR_Bcap_minus_Bmask_fixed": 0.06686821304010113,
+    "practical_margin": 0.01
+  },
+  "product_fpr": {
+    "porcelain_doll": {
+      "B-cap": 0.11618257261410789,
+      "B-mask-fixed": 0.11618257261410789
+    },
+    "sim_card_set": {
+      "B-cap": 0.1285140562248996,
+      "B-mask-fixed": 0.0963855421686747
+    }
+  },
+  "qualification": {
+    "porcelain_doll": 174,
+    "porcelain_threshold_rank_k": 158,
+    "sim_card_set": 181,
+    "sim_threshold_rank_k": 164
+  },
+  "schema": "abmg.m1w4_r2.safe_aggregate_status.v1",
+  "scientific_verdict": "FPR_CONSTRAINT_NOT_MET",
+  "state_coverage": {
+    "direct_checkpoints_verified": 36,
+    "feedback_events_verified": 226,
+    "porcelain_doll": 114,
+    "sim_card_set": 112
+  },
+  "status": "COMPLETE"
+}

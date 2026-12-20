@@ -1,0 +1,52 @@
+{
+  "calibration": {
+    "feature_cache_bytes": 22799974656,
+    "gpu_peak_allocated_bytes": 1125727744,
+    "gpu_peak_reserved_bytes": 1321205760,
+    "local_output_tree_bytes": 22819322223,
+    "process_cpu_seconds": 2539.828125,
+    "rss_after_bytes": 13820776448,
+    "wall_seconds": 2643.1070151999593
+  },
+  "environment": {
+    "conda_environment": "torch",
+    "cuda": "11.7",
+    "python": "3.11.14",
+    "torch": "2.0.1+cu117",
+    "torch_threads": 2
+  },
+  "evaluation": {
+    "gpu_compute_used": false,
+    "process_cpu_seconds": 0.609375,
+    "rss_after_bytes": 97468416,
+    "wall_seconds": 0.646818200009875
+  },
+  "feature_preparation": {
+    "elapsed_seconds": 118.68013730098028,
+    "feature_bytes_total": 22799974656,
+    "feature_dtype": "float32",
+    "gpu_peak_allocated_bytes": 694736384,
+    "process_cpu_seconds": "NOT_RECORDED",
+    "rss_after_bytes": 2777583616,
+    "rss_before_bytes": 1359482880,
+    "white_list_views": 1775
+  },
+  "host": {
+    "cpu_identifier": "Intel64 Family 6 Model 191 Stepping 2",
+    "gpu": "NVIDIA GeForce RTX 3090 Ti",
+    "gpu_total_memory_bytes": 25756696576,
+    "logical_cpu_count": 16,
+    "ram_bytes": 68523839488
+  },
+  "privacy": "No image paths, whitelist identities, features, per-object rows, private file hashes, or private receipts are included.",
+  "schema": "abmg.m1w4_r2.safe_resource_summary.v1",
+  "state_recovery": {
+    "direct_checkpoint_files_verified": 36,
+    "gpu_peak_allocated_bytes": 837185536,
+    "gpu_peak_reserved_bytes": 937426944,
+    "process_cpu_seconds": 27.71875,
+    "rss_after_bytes": 2187018240,
+    "wall_seconds": 29.173180499929003
+  },
+  "status": "COMPLETE"
+}

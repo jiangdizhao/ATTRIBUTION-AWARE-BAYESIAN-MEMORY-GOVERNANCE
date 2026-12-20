@@ -150,3 +150,14 @@ Post-run review found malformed math markup in the frozen A-II-0 contract's poin
 - **归档：** [M1-W4-R1 索引](research_preparation/abmg_m1w4_r1_archive/README.md)、[资格停止报告](research_preparation/abmg_m1w4_r1_archive/M1W4_R1_QUALIFICATION_REPORT.md)、[最低恢复要求](research_preparation/abmg_m1w4_r1_archive/MINIMUM_RECOVERY_REQUIREMENTS.md)及安全聚合 JSON。Direction A 和其他研究记录保留。
 
 本轮到此停止，不启动后续 ABMG 实验。
+
+## ABMG M1-W4-R2 — 官方 sample key 资格修订与独立正常对象校准（2026-12-20）
+
+- **结论：** `FPR_CONSTRAINT_NOT_MET`。Real-IAD 官方 sample key 与本地旧路径分组逐成员一一对应；最终合格独立正常五视角对象为 porcelain_doll 174、sim_card_set 181。物理序列号独立性仍未验证。
+- **状态恢复/校准：** 已核对 226 条反馈事件、36 个直接历史检查点；完整覆盖 114/112 个阈值状态。仅对最终白名单内 1,775 个正常视角补齐特征。1,515 个对象级预测在关联测试真值前封存。
+- **主结果：** `FNR(B-cap)-FNR(B-mask-fixed)` 等权宏平均 +6.69 pp，配对区块 95% 区间 [+4.81,+8.68] pp；但 4 个产品/分支操作点中 3 个实际 FPR 高于 10%（瓷娃娃两臂 11.62%；sim_card_set B-cap 12.85%）。不能声称在预定 FPR 约束下有可部署优势。固定排序与 M1-W3 封存分数一致；本结果不改写 M1-W3。
+- **R1 保留：** M1-W4-R1 原 `NOT_EVALUABLE` 判定、报告、资格脚本和收据未改动；R2 是基于官方公开样本键的版本化资格协议修订。
+- **数据边界：** 未打开 D-conf、旧 target folds、测试图像、未查询 Mask/Type 或混合源 JSON 的保护 test 字节。真实身份、白名单、特征、逐对象分数/预测和真值保留在本地忽略目录；Git 只归档安全聚合、冻结规则和本轮脚本。
+- **归档：** [M1-W4-R2 索引](research_preparation/abmg_m1w4_r2_archive/README.md)、[资格报告](research_preparation/abmg_m1w4_r2_archive/M1W4_R2_QUALIFICATION_REPORT.md)、[最终报告](research_preparation/abmg_m1w4_r2_archive/M1W4_R2_FINAL_REPORT.md)、[安全总摘要](research_preparation/abmg_m1w4_r2_archive/SAFE_AGGREGATE_STATUS.json)。
+
+本轮 M1-W4-R2 到此结束，不启动后续 ABMG 实验。Direction A 和此前研究记录继续保留。
