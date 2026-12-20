@@ -109,3 +109,13 @@ Post-run review found malformed math markup in the frozen A-II-0 contract's poin
 - **FPR-cap 离线端点：** 四臂均按产品独立选择封存全流上 FPR≤10% 的可达阈值。主差为 `FNR(B-cap)−FNR(B-mask-fixed)`：porcelain_doll +11.61 pp（95% 配对区块区间 [−0.75, +17.60] pp），sim_card_set +2.56 pp（[−0.62, +6.41] pp），等产品宏平均 +7.08 pp（[+0.58, +10.59] pp）。两产品点估计均有利于 Mask，但区间下界未超过预锁 1 pp 实用门槛，也没有落入等效界；判定为 **INSUFFICIENT EVIDENCE**。这些是封存测试标签参与阈值选择的离线 ROC 可达诊断，不能作为部署阈值或部署收益。
 - **独立对象校准：** `NOT_EVALUABLE`。C64 每产品 64 个单视角属于不同对象，没有完整五视角正常对象组；不据此判为校准失败。取得合法独立完整五视角正常对象、冻结特征、可追溯身份以及每个校准时点的分支专属预测前状态后，才可能另行评估。
 - **归档：** [M1-W3 报告](research_preparation/abmg_m1w3_archive/M1W3_BCAP_VS_MASK_REPORT.md)、[事前分析锁](research_preparation/abmg_m1w3_archive/M1W3_ANALYSIS_LOCK.md)、[缓存验收](research_preparation/abmg_m1w3_archive/CACHE_VALIDATION.md)、[Binary 隔离说明](research_preparation/abmg_m1w3_archive/BINARY_FEATURE_ISOLATION.md)、[校准状态](research_preparation/abmg_m1w3_archive/OBJECT_CALIBRATION_STATUS.md)及安全聚合 JSON。完整预测、逐项反馈、标签与状态仍为本地 local-only。本轮到此停止，没有启动下一项研究。
+## ABMG M1-W4 Independent Five-View Object-Level Calibration（2026-12-20）
+
+- **判定：** `OBJECT_CALIBRATION = NOT_EVALUABLE`。每产品当前获准的正常身份组为 68 个，由 4 个 Support 和 64 个 C64 旧校准对象组成，但没有完整且角色隔离的 C1–C5 正常对象组。没有计算新阈值、性能指标或测试 FPR。
+- **资产边界：** Support 与 C64、测试身份交集均为零，跨角色图像摘要重复数为零。其他训练组的正常身份及权限为 `UNKNOWN / NOT_AUTHORIZED`，242 和 249 只是历史训练源规模，未据此扩展访问。
+- **状态覆盖：** 初始点及反馈计数 16、32、48、64、80、96、112、113 的 C0/C1 摘要与对应状态收据核验一致，每产品共 9 个直接时间点。总需求为 porcelain_doll 114 点、sim_card_set 112 点。其余 105 和 103 个中间点未恢复。没有启动状态重放。
+- **结果边界：** M1-W3 的 `INSUFFICIENT EVIDENCE` 及其封存分数保持不变。未创建校准锁、阈值轨迹或性能结果文件，未读取新图像、标签、Mask 或 Type，未重编码特征，也未改动 C0、C1、反馈或模型。
+- **后续最低条件：** 需要明确批准的独立正常工件白名单、每件工件的完整五视角映射和正常状态、兼容冻结特征，以及对稀疏检查点之间进行确定性状态恢复并逐事件核验的授权。建议的每产品 80–100 组只作资源规划，不代表本轮已获准使用。
+- **归档：** [M1-W4 索引](research_preparation/abmg_m1w4_archive/README.md)、[输入盘点](research_preparation/abmg_m1w4_archive/CALIBRATION_INPUT_INVENTORY.md)、[状态覆盖](research_preparation/abmg_m1w4_archive/CALIBRATION_STATE_COVERAGE.md)、[最终报告](research_preparation/abmg_m1w4_archive/M1W4_FINAL_REPORT.md)、[最低恢复要求](research_preparation/abmg_m1w4_archive/MINIMUM_CALIBRATION_RECOVERY_REQUIREMENTS.md)及安全聚合 JSON。
+
+本轮到此停止，Direction A 及其他历史记录均保留。\n

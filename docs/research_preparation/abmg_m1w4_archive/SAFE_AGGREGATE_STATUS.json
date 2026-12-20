@@ -1,0 +1,90 @@
+{
+  "schema": "abmg.m1w4.safe_aggregate_status.v1",
+  "status": "NOT_EVALUABLE",
+  "calibration_executed": false,
+  "performance_metrics_computed": false,
+  "new_thresholds_computed": false,
+  "new_images_opened": 0,
+  "new_labels_read": 0,
+  "new_features_encoded": 0,
+  "new_feedback_events": 0,
+  "missing_state_replay_executed": false,
+  "m1w3_result_changed": false,
+  "products": {
+    "porcelain_doll": {
+      "authorized_normal_identity_groups": 68,
+      "support_role_groups": 4,
+      "c64_legacy_calibration_groups": 64,
+      "support_c64_overlap": 0,
+      "support_test_overlap": 0,
+      "c64_test_overlap": 0,
+      "complete_five_view_groups": 0,
+      "parameter_selection_overlap": "UNKNOWN_NOT_AUTHORIZED",
+      "other_unlisted_role_overlap": "UNKNOWN_NOT_AUTHORIZED",
+      "compatible_single_view_feature_records": 64,
+      "compatible_complete_five_view_feature_groups": 0,
+      "role_isolated_calibration_groups": 0,
+      "calibration_eligible_groups": 0,
+      "required_state_timepoints_including_initial": 114,
+      "directly_present_and_digest_verified_timepoints": 9,
+      "restored_and_digest_verified_timepoints": 0,
+      "not_directly_present_or_restored_timepoints": 105
+    },
+    "sim_card_set": {
+      "authorized_normal_identity_groups": 68,
+      "support_role_groups": 4,
+      "c64_legacy_calibration_groups": 64,
+      "support_c64_overlap": 0,
+      "support_test_overlap": 0,
+      "c64_test_overlap": 0,
+      "complete_five_view_groups": 0,
+      "parameter_selection_overlap": "UNKNOWN_NOT_AUTHORIZED",
+      "other_unlisted_role_overlap": "UNKNOWN_NOT_AUTHORIZED",
+      "compatible_single_view_feature_records": 64,
+      "compatible_complete_five_view_feature_groups": 0,
+      "role_isolated_calibration_groups": 0,
+      "calibration_eligible_groups": 0,
+      "required_state_timepoints_including_initial": 112,
+      "directly_present_and_digest_verified_timepoints": 9,
+      "restored_and_digest_verified_timepoints": 0,
+      "not_directly_present_or_restored_timepoints": 103
+    }
+  },
+  "broader_training_pool": {
+    "reported_group_sizes": {
+      "porcelain_doll": 242,
+      "sim_card_set": 249
+    },
+    "normal_identity_status": "UNKNOWN",
+    "access_status": "NOT_AUTHORIZED",
+    "used_as_calibration_count": false
+  },
+  "state_recovery": {
+    "direct_checkpoints": "initial, q016, q032, q048, q064, q080, q096, q112, q113",
+    "all_direct_c0_c1_digests_match_receipts": true,
+    "intermediate_event_states_restored": 0,
+    "unrecoverable_count_proven": 0,
+    "unverified_intermediate_states": {
+      "porcelain_doll": 105,
+      "sim_card_set": 103
+    }
+  },
+  "evaluation": {
+    "object_calibration": "NOT_EVALUABLE",
+    "actual_fpr": "NOT_COMPUTED",
+    "fnr": "NOT_COMPUTED",
+    "ber": "NOT_COMPUTED",
+    "confusion_counts": "NOT_COMPUTED",
+    "paired_uncertainty": "NOT_COMPUTED"
+  },
+  "future_planning_estimate": {
+    "objects_per_product": "80-100",
+    "five_view_features_total": "800-1000 views",
+    "fp32_feature_storage_gb": "10.3-12.9 raw; 10.7-13.4 with derived features",
+    "feature_encoding_gpu_seconds": "59-74",
+    "two_arm_calendar_scoring_gpu_seconds": "366-457",
+    "state_restore_cpu_minutes": "about 2.2, extrapolated",
+    "cpu_image_preprocessing": "unmeasured"
+  },
+  "public_data_policy": "aggregate counts and statuses only; no identities, labels, paths, features, image hashes or state hashes"
+}
