@@ -1,0 +1,98 @@
+{
+  "schema": "abmg.m1w4_r1.safe_qualification_summary.v1",
+  "verdict": "NOT_EVALUABLE",
+  "stop_stage": "STAGE_1_QUALIFICATION",
+  "authorization": {
+    "A_training_qualification_metadata": "APPROVED_AND_USED",
+    "B1_whitelist_frozen_features": "APPROVED_NOT_USED",
+    "B2_whitelist_normal_image_feature_extraction": "APPROVED_NOT_USED",
+    "C_deterministic_historical_state_restore": "APPROVED_NOT_USED",
+    "D_sealed_post_evaluation_truth_projection": "APPROVED_NOT_USED"
+  },
+  "products": {
+    "porcelain_doll": {
+      "training_metadata_rows_read": 1210,
+      "normal_status_rows": 1210,
+      "complete_normal_c1_c5_registered_path_groups": 242,
+      "explicit_identity_field_group_count": 0,
+      "explicit_physical_id_field_present": false,
+      "physical_identity_verified_group_count": 0,
+      "support_overlap_groups": 4,
+      "c64_or_legacy_calibration_overlap_groups": 64,
+      "known_test_overlap_groups": 0,
+      "known_path_alias_or_duplicate_groups": 0,
+      "known_role_clear_registered_path_groups": 174,
+      "additional_parameter_selection_role_projection": "UNKNOWN_NO_LEGAL_PROJECTION",
+      "other_protected_role_projection": "UNKNOWN_NO_LEGAL_PROJECTION",
+      "cross_role_image_content_duplicate_projection": "UNKNOWN_NO_LEGAL_HASH_OR_SOURCE_PROJECTION",
+      "final_eligible_independent_normal_artifacts": 0,
+      "minimum_n9_support_met": false
+    },
+    "sim_card_set": {
+      "training_metadata_rows_read": 1245,
+      "normal_status_rows": 1245,
+      "complete_normal_c1_c5_registered_path_groups": 249,
+      "explicit_identity_field_group_count": 0,
+      "explicit_physical_id_field_present": false,
+      "physical_identity_verified_group_count": 0,
+      "support_overlap_groups": 4,
+      "c64_or_legacy_calibration_overlap_groups": 64,
+      "known_test_overlap_groups": 0,
+      "known_path_alias_or_duplicate_groups": 0,
+      "known_role_clear_registered_path_groups": 181,
+      "additional_parameter_selection_role_projection": "UNKNOWN_NO_LEGAL_PROJECTION",
+      "other_protected_role_projection": "UNKNOWN_NO_LEGAL_PROJECTION",
+      "cross_role_image_content_duplicate_projection": "UNKNOWN_NO_LEGAL_HASH_OR_SOURCE_PROJECTION",
+      "final_eligible_independent_normal_artifacts": 0,
+      "minimum_n9_support_met": false
+    }
+  },
+  "execution": {
+    "candidate_frozen_features_examined": false,
+    "candidate_images_read": 0,
+    "new_features_encoded": 0,
+    "model_loaded": false,
+    "scoring_state_restoration_executed": false,
+    "analysis_lock_created": false,
+    "thresholds_computed": false,
+    "predictions_sealed": false,
+    "test_truth_fields_decoded_or_used": false,
+    "performance_metrics_computed": false,
+    "m1w3_result_changed": false
+  },
+  "inherited_state_coverage_not_revalidated": {
+    "porcelain_doll": {
+      "required_points": 114,
+      "prior_archive_direct_points": 9,
+      "prior_archive_intermediate_points_pending": 105
+    },
+    "sim_card_set": {
+      "required_points": 112,
+      "prior_archive_direct_points": 9,
+      "prior_archive_intermediate_points_pending": 103
+    }
+  },
+  "scope_correction": {
+    "discarded_initial_pass_hashed_full_source_json": true,
+    "discarded_initial_pass_scanned_test_section_raw_bytes_to_skip": true,
+    "initial_pass_decoded_or_used_test_fields_labels_or_results": false,
+    "initial_pass_used_for_qualification": false,
+    "final_pass_stopped_after_train_projection": true,
+    "final_pass_read_test_section": false
+  },
+  "resources": {
+    "conda_environment": "torch",
+    "python_version": "3.11.14",
+    "gpu_seconds": 0,
+    "final_train_only_process_cpu_seconds": 0.578125,
+    "final_train_only_script_wall_seconds": 0.576186,
+    "peak_ram_bytes": null,
+    "peak_ram_status": "NOT_CAPTURED",
+    "new_private_qualification_file_bytes": 959895,
+    "new_feature_cache_bytes": 0
+  },
+  "execution_provenance": {
+    "worktree_base_commit": "14796f8955b52564bc57229056ca295d34fc814a",
+    "qualification_script_sha256": "28E8370603BF816ECF4D8997F3933B1E32F5275FC79DAF4795FA38386A606F8B"
+  }
+}

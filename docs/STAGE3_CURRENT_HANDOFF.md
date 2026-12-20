@@ -138,3 +138,15 @@ Post-run review found malformed math markup in the frozen A-II-0 contract's poin
 - **Persistence:** restart recovery passed after answer write, after gateway Reveal, and after model commit before gateway acknowledgement. One logical event was applied at most once. The frozen contract and safe aggregate are indexed at [A-II-1 archive](research_preparation/p1a_ii_1/README.md); detailed per-event traces and screenshots remain local-only.
 - **Inputs and boundaries:** used only cached synthetic DINOv2 features and valid-patch masks. No backbone inference, feature extraction, real image, real annotation, Point, truth, or held-out item was accessed. Real pilot remains unstarted and needs a separate owner authorization with a bounded source queue.
 - **Next action:** owner review of the engineering archive. Do not infer scientific success or begin A-II-2 from this acceptance result.
+
+## ABMG M1-W4-R1 资格准入停止（2026-12-20）
+
+- **唯一科学判定：** `OBJECT_CALIBRATION = NOT_EVALUABLE`。资格门在阶段 1 未通过，本轮停止。
+- **资格核查：** porcelain_doll 有 242 个、sim_card_set 有 249 个完整正常 C1–C5 路径登记组。训练元数据没有独立 physical ID 字段，已验证物理工件身份数均为 0。排除已知 Support/C64 角色后有 174/181 个路径登记组，但额外参数选择/保护角色及跨角色图像内容重复投影均为 `UNKNOWN`；这些组不构成白名单。每产品最终合格正常工件数为 0，低于 n=9 最低可计算支持。
+- **阶段边界：** B1/B2/C/D 均已授权但未到达。未检查候选特征、读取候选图像、生成特征、恢复 C0/C1 状态、生成阈值或预测、关联测试真值，也未计算性能指标。已有 M1-W4 归档的状态覆盖记录仅作继承，未复核：每产品 9 个直接点；114/112 个所需点中的 105/103 个中间点仍待核验。
+- **历史结果：** M1-W3 的 `INSUFFICIENT EVIDENCE` 与封存结果未更改。本轮没有产生 B-cap 对 B-mask-fixed 的性能比较。
+- **范围修正披露：** 初版资格脚本曾计算完整源 JSON 哈希并扫描训练段后的测试区段原始字节以跳过该区段；未解码或使用测试字段、标签或结果，初版输出已作废。最终 train-only 版本在获准训练投影处返回，未读取测试区段。
+- **资源与隐私：** 最终资格脚本在 `torch` 环境运行，CPU 0.578125 秒、脚本墙钟 0.576186 秒、GPU 0 秒；峰值 RAM 未捕获。完整私有资格清单仍是本地 `local-only` 文件。未新增特征缓存。
+- **归档：** [M1-W4-R1 索引](research_preparation/abmg_m1w4_r1_archive/README.md)、[资格停止报告](research_preparation/abmg_m1w4_r1_archive/M1W4_R1_QUALIFICATION_REPORT.md)、[最低恢复要求](research_preparation/abmg_m1w4_r1_archive/MINIMUM_RECOVERY_REQUIREMENTS.md)及安全聚合 JSON。Direction A 和其他研究记录保留。
+
+本轮到此停止，不启动后续 ABMG 实验。
