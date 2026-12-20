@@ -119,3 +119,13 @@ Post-run review found malformed math markup in the frozen A-II-0 contract's poin
 - **归档：** [M1-W4 索引](research_preparation/abmg_m1w4_archive/README.md)、[输入盘点](research_preparation/abmg_m1w4_archive/CALIBRATION_INPUT_INVENTORY.md)、[状态覆盖](research_preparation/abmg_m1w4_archive/CALIBRATION_STATE_COVERAGE.md)、[最终报告](research_preparation/abmg_m1w4_archive/M1W4_FINAL_REPORT.md)、[最低恢复要求](research_preparation/abmg_m1w4_archive/MINIMUM_CALIBRATION_RECOVERY_REQUIREMENTS.md)及安全聚合 JSON。
 
 本轮到此停止，Direction A 及其他历史记录均保留。\n
+
+## Direction A A-II-0-R1 — synthetic feedback acceptance repair (2026-12-20)
+
+- The versioned synthetic-only contract is frozen at `b9a84ba59d91025d996658e98771ca0396fbfa9f99de8fd7ea11a3d096581e3a`; the historical R0 contract and R0 run remain unchanged.
+- Pair-08 was visually reviewed before its stored score/weights were opened. The registered displayed comparison is contradicted by visible texture disruption. R0's registered 0/2 result is preserved; the post-review descriptive recount is 1/2 without retraining.
+- The final R1 eventloop-v2 path uses one-answer-per-event process isolation, strict event/seal ordering and idempotent recovery. Six candidates produced four accepted updates and two skips; the state digest and both held-out scores exactly match the preserved R0 artifacts.
+- Two fixed P/D synthetic controls produced positive frozen-readout response deltas (+0.03737, +0.02723). This is limited synthetic-control evidence, not real-image validity or transfer evidence.
+- All R1 event/gateway, future-label permutation, repeat, antisymmetry, skip and three interruption-recovery checks passed. R0's recorded source hashes for all five Python modules differ from the current source tree, so exact byte-level reconstruction of the R0 source remains unavailable.
+- No real images, real labels or protected assets were accessed. No real annotation was started. The R1 headless gateway is not yet wired into the annotation GUI; a separate GUI integration/Windows regression is required before any real pilot.
+- Details: [R1 acceptance report](research_preparation/p1a_ii_feedback_r1/A_II_0_R1_ACCEPTANCE_REPORT.md), [event isolation](research_preparation/p1a_ii_feedback_r1/EVENT_ISOLATION_VALIDATION.md), and [controlled visual response](research_preparation/p1a_ii_feedback_r1/CONTROLLED_VISUAL_RESPONSE.md).

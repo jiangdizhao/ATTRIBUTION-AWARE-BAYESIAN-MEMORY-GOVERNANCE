@@ -1,0 +1,51 @@
+{
+  "schema": "last_paper.a_ii_0_r1.safe_aggregate.v1",
+  "task": "A-II-0-R1 Versioned Synthetic Feedback Acceptance Repair",
+  "engineering_status": "ENGINEERING_PASS",
+  "visual_status": "VISUAL_RESPONSE_SUPPORTED_ON_SYNTHETIC_CONTROLS",
+  "real_data_status": "NOT_RUN",
+  "r0_contract_sha256": "0f99c9abdb80b6ea8a6067d63af137fdc6765a203a85f59269092b7771aed592",
+  "r1_contract_sha256": "b9a84ba59d91025d996658e98771ca0396fbfa9f99de8fd7ea11a3d096581e3a",
+  "r1_final_replay": {
+    "version": "eventloop_v2",
+    "development_events": 6,
+    "accepted_updates": 4,
+    "skipped_events": 2,
+    "q_plus": 2,
+    "q_minus": 1,
+    "q_zero": 1,
+    "state_digest_matches_r0": true,
+    "state_digest": "60d3a07ac5f28dabff00429a3aa0ed89b52e1c68bdbae32ed64ae3c9d45a3c5c",
+    "stage_a_prediction_seal_sha256": "48c53dcac1da39aaa906dfd7ab7bb8f76723774a7738ff0354a21ddb5770aa71",
+    "heldout_scores_match_r0_atol_1e_minus_8": true,
+    "registered_directional_result": "0/2",
+    "descriptive_result_after_pair08_review": "1/2"
+  },
+  "pair08_review": {
+    "status": "CONTRADICTED",
+    "review_sealed_before_local_pair08_score_or_weight_access": true,
+    "prior_aggregate_known": true,
+    "retrained": false
+  },
+  "controlled_synthetic_response": {
+    "backgrounds": 2,
+    "new_images": 4,
+    "positive_delta_a_count": 2,
+    "delta_a": [0.03736752903262765, 0.027228213077478428],
+    "epsilon_delta": 1e-08,
+    "labels_used": false,
+    "backbone_trained": false
+  },
+  "r1_tests": {
+    "passed": true,
+    "private_summary_sha256": "d80251bcadd2e781768161499a10dafe0d501362bcaff385f00a8cd52935feef",
+    "gateway_order_and_seal_checks": true,
+    "future_permutation_invariance": true,
+    "notes_and_single_state_independence": true,
+    "q_zero_and_skip_checks": true,
+    "blind_repeat_no_second_update": true,
+    "three_interruption_recovery_cases": true
+  },
+  "provenance_limit": "All five source module hashes recorded by R0 run_configuration differ from present tracked source bytes; persisted R0 state and predictions were independently checked and exactly reproduced by R1. The exact R1 controlled-response runner SHA at its original scoring invocation was not captured; its subsequent code change only made the local R0 path an explicit CLI argument.",
+  "not_included": ["images", "raw labels", "features", "model state", "per-event answers", "per-event receipts", "point coordinates", "GUI screenshots"]
+}
