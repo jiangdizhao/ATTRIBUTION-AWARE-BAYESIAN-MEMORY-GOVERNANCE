@@ -161,3 +161,9 @@ Post-run review found malformed math markup in the frozen A-II-0 contract's poin
 - **归档：** [M1-W4-R2 索引](research_preparation/abmg_m1w4_r2_archive/README.md)、[资格报告](research_preparation/abmg_m1w4_r2_archive/M1W4_R2_QUALIFICATION_REPORT.md)、[最终报告](research_preparation/abmg_m1w4_r2_archive/M1W4_R2_FINAL_REPORT.md)、[安全总摘要](research_preparation/abmg_m1w4_r2_archive/SAFE_AGGREGATE_STATUS.json)。
 
 本轮 M1-W4-R2 到此结束，不启动后续 ABMG 实验。Direction A 和此前研究记录继续保留。
+
+## ABMG M1-W5-D0 — Fixed-trajectory diagnosis (2026-12-28)
+
+- D0.1–D0.3 passed on 1,515 exposed development objects. W4-R2 remains `FPR_CONSTRAINT_NOT_MET`. Holding either effective threshold series fixed, M scores reduce FPR and raise FNR in both products. Threshold-only changes explain 74/84 FN repairs in the scalar comparison, while all 15 new FN are score-only.
+- With the M thresholds fixed, independent patchwise returns toward C0 leave at least 25 porcelain and 17 SIM normal positives (24 allowed each). Porcelain is impossible within this family. SIM is not ruled out. Of 105 prior repairs, 69 are exposed.
+- Eight of 15 new FN pass a necessary-condition screen for single-positive deletion. Actual dilution remains unknown. T is the first review question. No follow-up ran. See the [D0 archive](research_preparation/abmg_m1w5_d0_archive/README.md) and [report](research_preparation/abmg_m1w5_d0_archive/REPORT.md).

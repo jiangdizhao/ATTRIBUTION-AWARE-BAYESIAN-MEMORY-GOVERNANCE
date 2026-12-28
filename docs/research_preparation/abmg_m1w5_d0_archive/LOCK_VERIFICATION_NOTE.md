@@ -1,0 +1,5 @@
+# Lock byte verification supplement
+
+The first D0 preflight failed the direct lock check before reading any object predictions or outcomes. The original W4-R2 checkout no longer had the file. Neither the 20,869-byte historical Git blob (LF) nor the 20,998-byte D0 checkout (CRLF) directly matched the calibration receipt. We checked LF/CRLF serialization at the historical append sections and adjacent blank lines in memory. CRLF through line 84, then LF on lines 85 through 129, matches the locked SHA-256 exactly. Normalizing that serialization back to LF gives the original Git blob byte for byte. No text, historical file or receipt was edited. This verifies the lock content and byte representation without establishing continued availability of the original disk file.
+
+Before any individual outcome, the D0 verifier was updated to require this exact historical serialization and the unchanged normalized blob. The fresh run also requires the same digest in the recovery and prediction receipts. The original diagnostic specification and scientific checks stand. The aborted preflight remains separate locally.

@@ -1,0 +1,78 @@
+{
+  "identities_LF_sha256": {
+    "DIAGNOSTIC_SPEC.md": "55774d8b2541e21238aa41dd852935902ab188283106be7306ff2d9adad70b04",
+    "diagnose.py": "18854d9233e3efd42e3d74644f0f5931569eba0291866eb63dd65546c994eee4",
+    "test_diagnose.py": "6bab9db0be3aee87f2a46aca306258aa15cbe316b3d69644a13dcdbde97f41b3"
+  },
+  "python": "3.11.14",
+  "numpy": "1.24.1",
+  "OS": "Windows",
+  "threads": 1,
+  "products": {
+    "porcelain_doll": {
+      "D0.3": "PASS",
+      "files": 3,
+      "bytes": 14068864,
+      "payload": 14068480,
+      "views": 3790,
+      "positions": 2971360,
+      "selected": 121280,
+      "decisions": 758,
+      "D0.2": "PASS"
+    },
+    "sim_card_set": {
+      "D0.3": "PASS",
+      "files": 3,
+      "bytes": 14050304,
+      "payload": 14049920,
+      "views": 3785,
+      "positions": 2967440,
+      "selected": 121120,
+      "decisions": 757,
+      "D0.2": "PASS"
+    }
+  },
+  "pinned_producers_git_blob_sha256": {
+    "m1w2_r1/run_m1w2_r1.py": "6956cce4f549bc26d4e867a78db897b302eb77d38ac5458f0d50636101ce3cf8",
+    "m1w3/replay_bcap.py": "0f0d0da7a006bc0da0db4e1a5b9960dae0bc22efc310991f2593f1c92f9ab661",
+    "m1w3/bcap_engine.py": "be89a1d0fcbdabce1925f2c9e966a116498a93db5a5a20ee6546f03b406d4788",
+    "m1w4_r2/restore_and_calibrate.py": "5e93074b4d6e2b41afcd58354bf38a6e3c0efd3bf5b3a299d755520f807c41bf",
+    "m1w4_r2/evaluate_sealed_predictions.py": "019257f4cc0540619540da72d41a89f2e47e84dbe65991ed0a9caed38eac8c15",
+    "m1w1/native_runtime.py": "eb015a2d334404bb149455a3a5e165e9c5afa61e1c861567c46cee93fdf315f0",
+    "m1w1/native_writer.py": "82a24ae1573233048fe0879e244dceb0b8f371f98b8c9f33cfb1323a4e8d9b98"
+  },
+  "lock_match": {
+    "checkout": false,
+    "git_blob": false,
+    "same_normalized_text": true,
+    "mixed_ending_exact_match": true
+  },
+  "W4": {
+    "self_seals": 2,
+    "bound_files": 3,
+    "prior_checkpoint_count": 36,
+    "prior_feedback": 226,
+    "threshold_rows": 226,
+    "predictions": 1515
+  },
+  "scalar_sources": {
+    "global_seals": 2,
+    "product_seals": 4,
+    "group_seals": 3030,
+    "view_maxima": 3030,
+    "view_rows_per_arm": 7575,
+    "decisions": 3030,
+    "threshold_indices": 1515,
+    "pretruth_frozen": true
+  },
+  "truth_projection": {
+    "groups": 1515,
+    "historical_truth_file_binding": "UNAVAILABLE"
+  },
+  "D0.1": "PASS",
+  "wall_s": 5.91838450008072,
+  "cpu_s": 5.28125,
+  "peak_working_set_bytes": 198725632,
+  "bound_private_file_bytes": 55395186,
+  "files_historically_byte_checked": 23
+}
