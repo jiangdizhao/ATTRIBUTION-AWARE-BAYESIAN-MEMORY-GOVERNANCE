@@ -167,3 +167,9 @@ Post-run review found malformed math markup in the frozen A-II-0 contract's poin
 - D0.1–D0.3 passed on 1,515 exposed development objects. W4-R2 remains `FPR_CONSTRAINT_NOT_MET`. Holding either effective threshold series fixed, M scores reduce FPR and raise FNR in both products. Threshold-only changes explain 74/84 FN repairs in the scalar comparison, while all 15 new FN are score-only.
 - With the M thresholds fixed, independent patchwise returns toward C0 leave at least 25 porcelain and 17 SIM normal positives (24 allowed each). Porcelain is impossible within this family. SIM is not ruled out. Of 105 prior repairs, 69 are exposed.
 - Eight of 15 new FN pass a necessary-condition screen for single-positive deletion. Actual dilution remains unknown. T is the first review question. No follow-up ran. See the [D0 archive](research_preparation/abmg_m1w5_d0_archive/README.md) and [report](research_preparation/abmg_m1w5_d0_archive/REPORT.md).
+
+## ABMG M1-W5-T — 正常参考与同状态判别诊断（2026-12-28）
+
+- 1,515 件全部 BOTH_MATCH。M 相对 B 的缺陷参考排名在瓷娃娃、SIM 分别升 4.00、0.30 pp。同状态实际缺陷与正常工件按对数量加权的胜率分别升 4.10、0.97 pp。两产品均有选择性判别收益证据，SIM 较弱。
+- 限幅改变 3/3,030 个分支判定，均为误报变化。SIM 两次未刷新均未改变相关状态。W4-R2 保留 FPR_CONSTRAINT_NOT_MET。
+- 共用 M 生效阈值时，相对 C0 有益抑制 53 件、有害 45 件。基础余量的组间方向跨产品相反。P 仅作未来可证伪问题，未启动后续研究。见[索引](research_preparation/abmg_m1w5_t_archive/README.md)、[报告](research_preparation/abmg_m1w5_t_archive/REPORT.md)和[表格](research_preparation/abmg_m1w5_t_archive/TABLES.md)。

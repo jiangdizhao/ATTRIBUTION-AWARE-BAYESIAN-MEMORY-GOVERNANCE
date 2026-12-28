@@ -1,0 +1,139 @@
+{
+  "source": "bcba283f267101763955892e24787da558e3d6a5",
+  "LF_sha256": {
+    "audit.py": "901b6e2bfb503180e461b62768be2dbca0d76c9240d87d4c07db2ffe13392579",
+    "tables.py": "5f722cfc4b4c6dcaf36bb78d773df9b29c5771a34f8c19cc4cae880903c3dcb5",
+    "test_audit.py": "2df582321d5de96b3a894dbbe926837a590096c21221bac56b74676918fdd995",
+    "DIAGNOSTIC_SPEC.md": "f6947a8ac2dc0ee7684a2d47a485020b5283c74892c913db168303206a503552"
+  },
+  "started": "2026-12-28T09:20:27.773835+00:00",
+  "python": "3.11.14",
+  "numpy": "1.24.1",
+  "platform": "Windows",
+  "math_threads": 1,
+  "GPU": false,
+  "synthetic": "PASS",
+  "D0_code_sha256": "18854d9233e3efd42e3d74644f0f5931569eba0291866eb63dd65546c994eee4",
+  "lock_match": {
+    "checkout": false,
+    "git_blob": false,
+    "same_normalized_text": true,
+    "mixed_ending_exact_match": true
+  },
+  "W4": {
+    "self_seals": 2,
+    "bound_files": 3,
+    "prior_checkpoint_count": 36,
+    "prior_feedback": 226,
+    "threshold_rows": 226,
+    "predictions": 1515
+  },
+  "reference": {
+    "status": "PASS",
+    "rows": 40108,
+    "maxima": 80216,
+    "keys": 355
+  },
+  "porcelain_doll": {
+    "identity": {
+      "status": "PASS",
+      "paired_events": 113,
+      "pre_signatures": 1516,
+      "reference_triples": 114
+    },
+    "views_per_arm": 3790,
+    "decisions": 1516,
+    "groups": 758,
+    "group_seals": 1516,
+    "states": 114,
+    "active": 114,
+    "match_counts": {
+      "matchB": {
+        "MATCH": 758
+      },
+      "matchM": {
+        "MATCH": 758
+      },
+      "scope": {
+        "BOTH_MATCH": 758
+      }
+    },
+    "unrefreshed_summary": {
+      "events": 0,
+      "lengths_sorted": [],
+      "groups": 0,
+      "mismatch": 0,
+      "component_change_counts": [0, 0, 0]
+    }
+  },
+  "sim_card_set": {
+    "identity": {
+      "status": "PASS",
+      "paired_events": 113,
+      "pre_signatures": 1514,
+      "reference_triples": 112
+    },
+    "views_per_arm": 3785,
+    "decisions": 1514,
+    "groups": 757,
+    "group_seals": 1514,
+    "states": 112,
+    "active": 112,
+    "match_counts": {
+      "matchB": {
+        "MATCH": 757
+      },
+      "matchM": {
+        "MATCH": 757
+      },
+      "scope": {
+        "BOTH_MATCH": 757
+      }
+    },
+    "unrefreshed_summary": {
+      "events": 2,
+      "lengths_sorted": [1, 7],
+      "groups": 8,
+      "mismatch": 0,
+      "component_change_counts": [0, 0, 0]
+    }
+  },
+  "outcomes": {
+    "status": "PASS",
+    "D0_file_matches": 2,
+    "original_file_seal": "UNAVAILABLE",
+    "repairs": 105,
+    "harms": 28,
+    "new_FN": 15,
+    "new_FP": 13,
+    "H_normal": 53,
+    "H_defect": 45
+  },
+  "pretruth_seal": "PASS",
+  "status": "PASS",
+  "cpu_s": 5.3125,
+  "wall_s": 5.989179800031707,
+  "peak_working_set": 85786624,
+  "private_input_bytes": 49090837,
+  "unique_input_bytes": 48980782,
+  "unique_inputs": 33,
+  "byte_checked_unique": 47624047,
+  "tests_passed": 14,
+  "failures": 0,
+  "calibration_scores_byte_check": "PASS",
+  "whitelist_canonical": "PASS",
+  "calibration_view_values": 401080,
+  "trajectories_changed": 0,
+  "pretruth_before_projection": true,
+  "public_reconciliation": "PASS",
+  "stages": {
+    "receipts": "PASS",
+    "identity": "PASS",
+    "threshold_parity": "PASS",
+    "rank": "PASS",
+    "pairs": "PASS",
+    "clipping": "PASS",
+    "H": "PASS"
+  },
+  "W4_verdict": "FPR_CONSTRAINT_NOT_MET"
+}
